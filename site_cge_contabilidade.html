@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGE Contabilidade | Contabilidade, Certificado Digital e Emissor de NF-e</title>
+<meta name="description" content="Contabilidade online para MEI, ME e EPP em Vilhena/RO e todo o Brasil. Certificado digital A1 no mesmo dia, emissor de NF-e e programa de parceiros. CRC/TO 004878/O-7.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="CGE Contabilidade — contabilidade, certificado digital e emissor de NF-e">
+<meta property="og:description" content="Seu CNPJ em até 10 dias úteis, com abertura gratuita. Certificado A1 no mesmo dia. Emissor de NF-e incluso.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230A0A0A%27/%3E%3Crect x=%274%27 y=%274%27 width=%2756%27 height=%2756%27 rx=%2711%27 fill=%27none%27 stroke=%27%23CA983B%27 stroke-width=%272.4%27/%3E%3Ctext x=%2732%27 y=%2741%27 font-family=%27Arial%27 font-size=%2721%27 font-weight=%27bold%27 fill=%27%23CA983B%27 text-anchor=%27middle%27%3ECGE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   CGE CONTABILIDADE & GESTÃO EMPRESARIAL — site institucional
+   Marca: preto #0A0A0A · dourado #CA983B · amarelo #E6AD41
+   ============================================================ */
+:root{
+  --preto:#0A0A0A; --carvao:#111113; --grafite:#18181B; --grafite2:#202025;
+  --ouro:#CA983B; --ouro-claro:#E6AD41; --prata:#AAAAAC;
+  --texto:#F7F7F8; --suave:#95959C; --linha:rgba(202,152,59,.20);
+  --borda:#26262C; --ok:#2FBF71;
+  --raio:16px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  background:var(--preto); color:var(--texto); line-height:1.6;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:'Space Grotesk','Inter',sans-serif;font-weight:600;
+  letter-spacing:-.025em;line-height:1.15}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+@media(max-width:640px){.wrap{padding:0 18px}}
+
+/* ---------- topo ---------- */
+.topo{position:sticky;top:0;z-index:100;background:rgba(10,10,10,.88);
+  backdrop-filter:blur(16px);border-bottom:1px solid var(--linha)}
+.topo-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.marca{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.marca .selo{width:38px;height:38px;border:1.6px solid var(--ouro);border-radius:10px;
+  display:grid;place-items:center;color:var(--ouro);font-weight:700;font-size:13px;letter-spacing:.04em}
+.marca b{display:block;font-size:14.5px;letter-spacing:.04em;line-height:1.15;font-weight:600}
+.marca small{display:block;font-size:8.5px;letter-spacing:.18em;color:var(--suave);font-weight:500;margin-top:2px}
+nav.menu{display:flex;align-items:center;gap:4px}
+nav.menu a{padding:9px 13px;border-radius:8px;font-size:13.5px;font-weight:500;
+  color:var(--prata);transition:.16s;white-space:nowrap}
+nav.menu a:hover{color:var(--ouro);background:rgba(202,152,59,.07)}
+nav.menu a.on{color:var(--ouro)}
+.acoes-topo{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:10px;border:1px solid transparent;
+  font-size:14px;font-weight:600;cursor:pointer;transition:.18s;font-family:inherit;white-space:nowrap}
+.btn-ouro{background:linear-gradient(180deg,var(--ouro-claro),var(--ouro));color:#0A0A0A;
+  box-shadow:0 4px 20px rgba(202,152,59,.18)}
+.btn-ouro:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-linha{border-color:var(--borda);color:var(--texto);background:rgba(255,255,255,.02)}
+.btn-linha:hover{border-color:var(--ouro);color:var(--ouro)}
+.btn-zap{background:#1FB855;color:#fff}
+.btn-zap:hover{filter:brightness(1.08)}
+.btn-bloco{width:100%}
+.btn-sm{padding:9px 16px;font-size:13px}
+.btn-lg{padding:15px 30px;font-size:15.5px}
+.btn-ghost{background:none;border:none;color:var(--suave);padding:9px}
+.btn-ghost:hover{color:var(--texto)}
+.menu-mob{display:none;background:none;border:none;color:var(--texto);font-size:22px;cursor:pointer;padding:8px}
+@media(max-width:960px){
+  nav.menu{display:none}
+  .menu-mob{display:block}
+  .acoes-topo .btn-linha{display:none}
+}
+@media(max-width:480px){.acoes-topo .btn-ouro{padding:10px 16px;font-size:13px}}
+
+/* menu mobile aberto */
+.menu-aberto{display:flex!important;flex-direction:column;position:absolute;top:74px;left:0;right:0;
+  background:var(--carvao);border-bottom:1px solid var(--linha);padding:14px 20px;gap:2px;z-index:99}
+.menu-aberto a{padding:13px 10px;border-radius:8px;font-size:15px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:88px 0 76px;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-340px;left:50%;transform:translateX(-50%);
+  width:1000px;height:700px;
+  background:radial-gradient(circle,rgba(202,152,59,.13) 0%,transparent 62%);
+  pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 72%);
+  -webkit-mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 72%)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;
+  gap:60px;align-items:center}
+@media(max-width:940px){.hero-in{grid-template-columns:1fr;gap:44px}}
+.olho{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.2em;
+  color:var(--ouro);border:1px solid var(--linha);padding:7px 15px;border-radius:100px;
+  margin-bottom:24px;font-weight:600}
+.olho::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--ouro);
+  box-shadow:0 0 10px var(--ouro)}
+.hero h1{font-size:clamp(32px,4.6vw,56px);margin-bottom:20px;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;position:relative;color:var(--ouro);white-space:nowrap}
+.hero h1 em::after{content:'';position:absolute;left:0;right:0;bottom:4px;height:8px;
+  background:rgba(202,152,59,.17);border-radius:2px;z-index:-1}
+.hero .sub{font-size:17px;color:var(--suave);max-width:520px;margin-bottom:32px;line-height:1.65}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.provas{display:flex;gap:26px;flex-wrap:wrap;padding-top:26px;border-top:1px solid var(--borda)}
+.prova .n{font-size:22px;font-weight:700;color:var(--ouro);letter-spacing:-.02em}
+.prova .t{font-size:12px;color:var(--suave);letter-spacing:.02em}
+
+/* card do hero */
+.card-hero{background:linear-gradient(160deg,var(--grafite) 0%,var(--carvao) 100%);
+  border:1px solid var(--borda);border-radius:20px;padding:28px;
+  box-shadow:0 30px 70px -20px rgba(0,0,0,.85),0 0 0 1px rgba(202,152,59,.06) inset}
+.card-hero .ch-top{display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--borda)}
+.card-hero .ch-top b{font-size:14px}
+.card-hero .ch-top span{font-size:10.5px;letter-spacing:.14em;color:var(--ouro)}
+.item-p{display:flex;align-items:center;gap:13px;padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,.045)}
+.item-p:last-child{border-bottom:none}
+.item-p .ic{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(202,152,59,.1);border:1px solid var(--linha);font-size:15px;flex-shrink:0}
+.item-p .tx{flex:1;min-width:0}
+.item-p .tx b{display:block;font-size:13.5px;font-weight:600}
+.item-p .tx small{font-size:11.5px;color:var(--suave)}
+.item-p .vl{font-size:13px;font-weight:600;color:var(--ouro);white-space:nowrap}
+
+/* ---------- seções ---------- */
+section{padding:76px 0}
+.sec-topo{max-width:660px;margin-bottom:44px}
+.sec-topo .marca-sec{font-size:11px;letter-spacing:.2em;color:var(--ouro);
+  font-weight:600;margin-bottom:14px;text-transform:uppercase}
+.sec-topo h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:14px}
+.sec-topo p{color:var(--suave);font-size:16px}
+.centro{margin-left:auto;margin-right:auto;text-align:center}
+
+/* pilares */
+.pilares{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:18px}
+.pilar{background:var(--carvao);border:1px solid var(--borda);border-radius:var(--raio);
+  padding:30px 26px;transition:.22s;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.pilar::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--ouro),transparent);opacity:0;transition:.25s}
+.pilar:hover{border-color:rgba(202,152,59,.32);transform:translateY(-4px);
+  box-shadow:0 20px 44px -18px rgba(0,0,0,.8)}
+.pilar:hover::before{opacity:1}
+.pilar .num{font-size:11px;letter-spacing:.18em;color:var(--ouro);font-weight:700;margin-bottom:16px}
+.pilar .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(202,152,59,.1);border:1px solid var(--linha);font-size:21px;margin-bottom:18px}
+.pilar h3{font-size:19px;margin-bottom:9px}
+.pilar p{color:var(--suave);font-size:14px;flex:1;margin-bottom:18px;line-height:1.62}
+.pilar .link{color:var(--ouro);font-size:13.5px;font-weight:600;display:inline-flex;
+  align-items:center;gap:6px;transition:.15s}
+.pilar:hover .link{gap:10px}
+
+/* lista de benefícios */
+.lista-check{list-style:none;display:flex;flex-direction:column;gap:11px}
+.lista-check li{display:flex;gap:10px;font-size:14px;color:var(--prata);line-height:1.55}
+.lista-check li::before{content:'✓';color:var(--ok);font-weight:700;flex-shrink:0;font-size:14px}
+
+/* planos */
+.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:18px;align-items:stretch}
+.plano{background:var(--carvao);border:1px solid var(--borda);border-radius:var(--raio);
+  padding:32px 26px;display:flex;flex-direction:column;position:relative;transition:.2s}
+.plano:hover{border-color:rgba(202,152,59,.3)}
+.plano.destaque{border-color:rgba(202,152,59,.42);background:linear-gradient(170deg,rgba(202,152,59,.07),var(--carvao) 42%);
+  box-shadow:0 22px 60px -26px rgba(202,152,59,.3)}
+.plano .tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);
+  background:linear-gradient(180deg,var(--ouro-claro),var(--ouro));color:#0A0A0A;
+  font-size:10px;letter-spacing:.12em;font-weight:700;padding:5px 14px;border-radius:100px;white-space:nowrap}
+.plano h3{font-size:16px;margin-bottom:5px;letter-spacing:.01em}
+.plano .para{font-size:12.5px;color:var(--suave);min-height:36px;margin-bottom:16px}
+.plano .preco{display:flex;align-items:baseline;gap:5px;margin-bottom:4px}
+.plano .preco .moeda{font-size:15px;color:var(--suave);font-weight:500}
+.plano .preco .val{font-size:36px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.plano .preco .por{font-size:13px;color:var(--suave)}
+.plano .nota{font-size:11.5px;color:var(--suave);margin-bottom:22px;min-height:17px}
+.plano .lista-check{margin-bottom:24px;flex:1}
+.plano .lista-check li{font-size:13px}
+
+/* faixa / callout */
+.faixa{background:linear-gradient(135deg,rgba(202,152,59,.11),rgba(202,152,59,.03));
+  border:1px solid var(--linha);border-radius:var(--raio);padding:40px;
+  display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+@media(max-width:760px){.faixa{grid-template-columns:1fr;padding:30px}}
+.faixa h3{font-size:24px;margin-bottom:8px}
+.faixa p{color:var(--suave);font-size:14.5px;max-width:560px}
+
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;counter-reset:p}
+.passo{position:relative;padding-left:52px}
+.passo::before{counter-increment:p;content:counter(p);position:absolute;left:0;top:0;
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid var(--linha);color:var(--ouro);font-size:14px;font-weight:700;
+  background:rgba(202,152,59,.07)}
+.passo h4{font-size:15px;margin-bottom:6px}
+.passo p{font-size:13.5px;color:var(--suave)}
+
+/* depoimentos */
+.depos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.depo{background:var(--carvao);border:1px solid var(--borda);border-radius:var(--raio);padding:26px}
+.depo .est{color:var(--ouro);font-size:13px;letter-spacing:2px;margin-bottom:12px}
+.depo p{font-size:14px;color:var(--prata);line-height:1.65;margin-bottom:16px;font-style:italic}
+.depo .quem{display:flex;align-items:center;gap:10px}
+.depo .av{width:34px;height:34px;border-radius:50%;background:rgba(202,152,59,.14);
+  border:1px solid var(--linha);display:grid;place-items:center;color:var(--ouro);
+  font-size:12px;font-weight:700}
+.depo .quem b{display:block;font-size:13px}
+.depo .quem small{font-size:11.5px;color:var(--suave)}
+
+/* faq */
+.faq{max-width:760px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--borda);padding:18px 0}
+.faq summary{cursor:pointer;font-size:15.5px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--ouro);font-size:20px;font-weight:400;flex-shrink:0}
+.faq details[open] summary::after{content:'−'}
+.faq details p{color:var(--suave);font-size:14px;padding-top:12px;line-height:1.7}
+
+/* contato/rodapé */
+.contato{background:var(--carvao);border-top:1px solid var(--borda);padding:64px 0 40px}
+.rod-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:44px}
+@media(max-width:860px){.rod-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:520px){.rod-grid{grid-template-columns:1fr}}
+.rod-grid h5{font-size:11px;letter-spacing:.16em;color:var(--ouro);margin-bottom:16px;font-weight:700}
+.rod-grid ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.rod-grid ul a,.rod-grid ul li{font-size:13.5px;color:var(--suave);transition:.15s}
+.rod-grid ul a:hover{color:var(--ouro)}
+.rod-base{border-top:1px solid var(--borda);padding-top:26px;display:flex;
+  justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--suave)}
+.rod-base b{color:var(--texto)}
+
+/* whatsapp flutuante */
+.zap-flut{position:fixed;right:22px;bottom:22px;z-index:90;width:56px;height:56px;
+  border-radius:50%;background:#1FB855;display:grid;place-items:center;
+  box-shadow:0 8px 28px rgba(31,184,85,.4);transition:.2s}
+.zap-flut:hover{transform:scale(1.07)}
+.zap-flut svg{width:28px;height:28px;fill:#fff}
+
+/* util */
+.ouro{color:var(--ouro)}
+.suave{color:var(--suave)}
+.mt{display:block;margin-top:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:860px){.grid2{grid-template-columns:1fr;gap:28px}}
+.tag-sec{display:inline-block;font-size:10.5px;letter-spacing:.14em;padding:5px 12px;
+  border-radius:100px;border:1px solid var(--linha);color:var(--ouro);font-weight:600;margin-bottom:14px}
+
+
+/* ===== v3 ===== */
+.cert-busca{background:var(--grafite);border:1px solid var(--borda);border-radius:var(--raio);
+  padding:26px;margin:34px 0 0}
+.cert-busca h3{font-size:17px;margin-bottom:6px}
+.cert-busca p.sub{color:var(--suave);font-size:13.5px;margin-bottom:16px}
+.cert-linha{display:flex;gap:10px;flex-wrap:wrap}
+.cert-linha input{flex:1 1 220px;min-width:0;background:var(--carvao);border:1px solid var(--borda);
+  color:var(--texto);padding:13px 15px;border-radius:10px;font-size:15px;font-family:inherit}
+.cert-linha input:focus{outline:none;border-color:var(--ouro)}
+.cert-res{margin-top:16px;font-size:13.5px;color:var(--suave);line-height:1.6}
+.cert-card{background:var(--carvao);border:1px solid var(--borda);border-radius:12px;
+  padding:15px 18px;margin-top:11px;display:flex;justify-content:space-between;
+  align-items:center;gap:14px;flex-wrap:wrap}
+.cert-card .cc-nome{font-weight:600;font-size:14.5px}
+.cert-card .cc-info{color:var(--suave);font-size:12.5px;margin-top:3px}
+.cc-status{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;
+  border-radius:20px;font-weight:600;white-space:nowrap}
+.cc-ativo{background:rgba(47,191,113,.14);color:#4ED896}
+.cc-venc{background:rgba(230,173,65,.14);color:var(--ouro-claro)}
+.cc-fim{background:rgba(220,70,70,.14);color:#FF8A8A}
+
+.form-cge{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+@media(max-width:700px){.form-cge{grid-template-columns:1fr}}
+.form-cge .campo{display:flex;flex-direction:column;gap:6px}
+.form-cge .campo.largo{grid-column:1/-1}
+.form-cge label{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:600}
+.form-cge input,.form-cge select,.form-cge textarea{background:var(--carvao);border:1px solid var(--borda);
+  color:var(--texto);padding:13px 15px;border-radius:10px;font-size:15px;font-family:inherit;width:100%}
+.form-cge input:focus,.form-cge select:focus,.form-cge textarea:focus{outline:none;border-color:var(--ouro)}
+.form-cge textarea{resize:vertical;min-height:90px}
+.form-cge .aceite{grid-column:1/-1;display:flex;gap:11px;align-items:flex-start;font-size:12.5px;
+  color:var(--suave);line-height:1.55}
+.form-cge .aceite input{width:18px;height:18px;flex:0 0 18px;margin-top:2px;accent-color:var(--ouro)}
+.form-cge button{grid-column:1/-1;justify-self:start}
+
+.logo-em{display:flex;align-items:center;gap:15px;background:var(--grafite);border:1px solid var(--borda);
+  border-radius:12px;padding:16px 20px;margin-bottom:26px;flex-wrap:wrap}
+.logo-em .em-selo{width:46px;height:46px;border-radius:11px;background:var(--ouro);
+  display:grid;place-items:center;color:#0A0A0A;font-weight:800;font-size:13px;
+  font-family:'Space Grotesk',sans-serif;flex:0 0 46px;letter-spacing:.02em}
+.logo-em .em-txt b{display:block;font-family:'Space Grotesk',sans-serif;font-size:15px;letter-spacing:.04em}
+.logo-em .em-txt small{display:block;font-size:11px;color:var(--suave);letter-spacing:.12em;margin-top:2px}
+.logo-em .btn{margin-left:auto}
+@media(max-width:620px){.logo-em .btn{margin-left:0;width:100%}}
+
+.brinde{display:inline-flex;align-items:center;gap:7px;background:rgba(202,152,59,.12);
+  border:1px solid rgba(202,152,59,.38);color:var(--ouro-claro);font-size:11.5px;font-weight:600;
+  padding:5px 11px;border-radius:20px;margin-bottom:14px;letter-spacing:.02em}
+.regimes{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}
+.regimes span{border:1px solid var(--linha);border-radius:20px;padding:6px 14px;font-size:12.5px;color:var(--suave)}
+.painel-mini{background:var(--grafite);border:1px solid var(--borda);border-radius:var(--raio);padding:24px;margin-top:26px}
+.painel-mini h4{font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:var(--suave);margin-bottom:16px}
+.pm-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.pm-grid{grid-template-columns:1fr}}
+.pm-item{background:var(--carvao);border:1px solid var(--borda);border-radius:10px;padding:14px 16px}
+.pm-item b{display:block;font-size:19px;font-family:'Space Grotesk',sans-serif;color:var(--ouro-claro)}
+.pm-item small{display:block;font-size:11.5px;color:var(--suave);margin-top:3px;letter-spacing:.03em}
+
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap topo-in">
+    <a href="#" class="marca">
+      <div class="selo">CGE</div>
+      <div><b>CGE CONTABILIDADE</b><small>GESTÃO EMPRESARIAL</small></div>
+    </a>
+
+    <nav class="menu" id="menu">
+      <a href="#contabilidade">Contabilidade</a>
+      <a href="#certificado">Certificado Digital</a>
+      <a href="#emissor">Emissor NF-e</a>
+      <a href="#parceiros">Seja Parceiro</a>
+      <a href="#proposta">Proposta</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+
+    <div class="acoes-topo">
+      <a href="#meus-certificados" class="btn btn-linha btn-sm">Meus certificados</a>
+      <a href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Quero%20falar%20com%20a%20CGE" class="btn btn-ouro btn-sm" target="_blank" rel="noopener">Falar agora</a>
+      <button class="menu-mob" onclick="document.getElementById('menu').classList.toggle('menu-aberto')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="olho">CRC/TO 004878/O-7</span>
+      <h1>Sua empresa com a<br>contabilidade <em>em ordem</em>.</h1>
+      <p class="sub">
+        Contabilidade, certificado digital e emissor de nota fiscal num lugar só.
+        Você abre o CNPJ em até 10 dias úteis, sem pagar a abertura, emite o
+        certificado no mesmo dia e ainda conta com um contador de verdade do outro lado.
+      </p>
+      <div class="btns">
+        <a href="https://wa.me/5563992856647?text=Quero%20abrir%20minha%20empresa" class="btn btn-ouro btn-lg" target="_blank" rel="noopener">Abrir minha empresa</a>
+        <a href="#planos" class="btn btn-linha btn-lg">Ver planos e preços</a>
+      </div>
+      <div class="provas">
+        <div class="prova"><div class="n">75</div><div class="t">clientes atendidos</div></div>
+        <div class="prova"><div class="n">76</div><div class="t">certificados emitidos</div></div>
+        <div class="prova"><div class="n">10 dias</div><div class="t">para abrir o CNPJ</div></div>
+        <div class="prova"><div class="n">100%</div><div class="t">digital</div></div>
+      </div>
+    </div>
+
+    <div class="card-hero">
+      <div class="ch-top">
+        <b>O que você resolve aqui</b>
+        <span>4 SERVIÇOS</span>
+      </div>
+      <div class="item-p">
+        <div class="ic">📊</div>
+        <div class="tx"><b>Contabilidade completa</b><small>MEI, ME e EPP · Simples, Presumido e Real</small></div>
+        <div class="vl">a partir de R$ 159,99</div>
+      </div>
+      <div class="item-p">
+        <div class="ic">🔐</div>
+        <div class="tx"><b>Certificado digital A1</b><small>CPF ou CNPJ · emitido no mesmo dia</small></div>
+        <div class="vl">R$ 160 / R$ 190</div>
+      </div>
+      <div class="item-p">
+        <div class="ic">🧾</div>
+        <div class="tx"><b>Emissor de NF-e</b><small>NF-e, NFC-e, NFS-e, CT-e e MDF-e</small></div>
+        <div class="vl">incluso</div>
+      </div>
+      <div class="item-p">
+        <div class="ic">🤝</div>
+        <div class="tx"><b>Programa de parceiros</b><small>Indique e receba comissão todo mês</small></div>
+        <div class="vl">até 30%</div>
+      </div>
+      <a href="https://wa.me/5563992856647?text=Quero%20atendimento%20da%20CGE" class="btn btn-ouro btn-bloco mt" target="_blank" rel="noopener">Falar com um especialista</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PILARES ================= -->
+<section id="servicos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">O QUE FAZEMOS</div>
+      <h2>Quatro serviços, um só escritório</h2>
+      <p>Você não precisa de quatro fornecedores. A CGE resolve do CNPJ à nota fiscal.</p>
+    </div>
+
+    <div class="pilares">
+      <a href="#contabilidade" class="pilar">
+        <div class="num">01</div>
+        <div class="ic">📊</div>
+        <h3>Contabilidade</h3>
+        <p>Abertura gratuita em até 10 dias úteis, troca de contador sem custo, apuração, folha e obrigações — no Simples, Presumido ou Real.</p>
+        <span class="link">Conhecer →</span>
+      </a>
+
+      <a href="#certificado" class="pilar">
+        <div class="num">02</div>
+        <div class="ic">🔐</div>
+        <h3>Certificado Digital</h3>
+        <p>Certificado A1 para CPF ou CNPJ, emitido por videoconferência. Você assina documentos e emite notas no mesmo dia.</p>
+        <span class="link">Comprar agora →</span>
+      </a>
+
+      <a href="#emissor" class="pilar">
+        <div class="num">03</div>
+        <div class="ic">🧾</div>
+        <h3>Emissor de NF-e</h3>
+        <p>Sistema para emitir NF-e, NFC-e, NFS-e, CT-e e MDF-e. Integrado à contabilidade, sem digitar nada duas vezes.</p>
+        <span class="link">Ver como funciona →</span>
+      </a>
+
+      <a href="#parceiros" class="pilar">
+        <div class="num">04</div>
+        <div class="ic">🤝</div>
+        <h3>Seja Parceiro</h3>
+        <p>Indique clientes e receba comissão recorrente todo mês. Material pronto, treinamento e painel para acompanhar.</p>
+        <span class="link">Quero ser parceiro →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTABILIDADE ================= -->
+<section id="contabilidade" style="background:var(--carvao);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap grid2">
+    <div>
+      <span class="tag-sec">SERVIÇO 01 · CONTABILIDADE</span>
+      <div class="sec-topo" style="margin-bottom:22px">
+        <h2>Seu contador atende,<br>explica e assina o que entrega</h2>
+        <p>Apuração, folha e obrigações no prazo. Todo mês você recebe o fechamento com o imposto apurado, o que foi recolhido e o resultado do período — explicado por quem assina o balanço.</p>
+      </div>
+
+      <div class="brinde">🎁 Certificado digital A1 do CNPJ incluso em todos os planos</div>
+
+      <ul class="lista-check">
+        <li><b>Abertura de empresa em até 10 dias úteis — abertura gratuita</b></li>
+        <li>Simples Nacional, Lucro Presumido e Lucro Real</li>
+        <li>Troca de contador sem custo de migração</li>
+        <li>Apuração mensal, DAS e guias federais</li>
+        <li>Folha de pagamento, pró-labore e eSocial</li>
+        <li>DEFIS, DCTFWeb, EFD-Reinf e EFD-ICMS/IPI</li>
+        <li>Balanço, DRE, ECD e ECF anual</li>
+        <li>Alteração contratual e encerramento</li>
+      </ul>
+
+      <div class="regimes">
+        <span>Simples Nacional</span>
+        <span>Lucro Presumido</span>
+        <span>Lucro Real</span>
+      </div>
+
+      <a href="#proposta" class="btn btn-ouro mt">Solicitar proposta</a>
+    </div>
+
+    <div class="planos" style="grid-template-columns:1fr">
+      <div class="plano">
+        <h3>MEI</h3>
+        <div class="para">Faturamento até R$ 81 mil por ano</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">159,99</span><span class="por">/mês</span></div>
+        <div class="nota">Abertura gratuita · certificado A1 do CNPJ incluso</div>
+        <ul class="lista-check">
+          <li>DAS mensal em dia</li>
+          <li>Declaração Anual (DASN-SIMEI)</li>
+          <li>Emissor de NF-e incluso</li>
+          <li>Atendimento direto com o contador</li>
+        </ul>
+        <a href="#proposta" class="btn btn-linha btn-bloco">Contratar MEI</a>
+      </div>
+
+      <div class="plano destaque">
+        <span class="tag">MAIS CONTRATADO</span>
+        <h3>ME</h3>
+        <div class="para">Simples Nacional · faturamento até R$ 30 mil/mês</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">499</span><span class="por">/mês</span></div>
+        <div class="nota">Emissor de NF-e · certificado A1 · abertura gratuita</div>
+        <ul class="lista-check">
+          <li>Tudo do plano MEI</li>
+          <li>Apuração do Simples Nacional</li>
+          <li>Folha de pagamento e pró-labore</li>
+          <li>Emissor de NF-e incluso</li>
+          <li>Balanço e DRE trimestral</li>
+          <li>Contador responsável direto</li>
+        </ul>
+        <a href="#proposta" class="btn btn-ouro btn-bloco">Contratar ME</a>
+      </div>
+
+      <div class="plano">
+        <h3>EPP</h3>
+        <div class="para">Faturamento acima de R$ 360 mil/ano</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">599,99</span><span class="por">/mês</span></div>
+        <div class="nota">Emissor e folha inclusos · certificado A1</div>
+        <ul class="lista-check">
+          <li>Tudo do plano ME</li>
+          <li>Balanço mensal</li>
+          <li>Planejamento tributário</li>
+          <li>Reunião mensal com o contador</li>
+        </ul>
+        <a href="#proposta" class="btn btn-linha btn-bloco">Contratar EPP</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICADO ================= -->
+<section id="certificado">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">SERVIÇO 02</div>
+      <h2>Certificado Digital A1</h2>
+      <p>Emitido por videoconferência, no mesmo dia. Serve para assinar documentos, emitir nota fiscal e acessar sistemas do governo.</p>
+    </div>
+
+    <!-- ---------- MEUS CERTIFICADOS ---------- -->
+    <div class="cert-busca" id="meus-certificados">
+      <h3>Já é nosso cliente? Veja seus certificados</h3>
+      <p class="sub">Digite o CPF ou CNPJ e veja o certificado ativo, a validade e o que está vencido.</p>
+      <div class="cert-linha">
+        <input type="text" id="certDoc" inputmode="numeric" placeholder="CPF ou CNPJ" maxlength="18" autocomplete="off">
+        <button class="btn btn-ouro" type="button" onclick="buscarCertificado()">Consultar</button>
+      </div>
+      <div class="cert-res" id="certResultado"></div>
+    </div>
+
+    <!-- ---------- COMPRA ---------- -->
+    <div class="planos" style="max-width:820px;margin:40px auto 0">
+      <div class="plano">
+        <h3>CPF · Pessoa Física</h3>
+        <div class="para">e-CPF A1 — para você, profissional ou sócio</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">160</span><span class="por">à vista</span></div>
+        <div class="nota">Validade de 1 ano</div>
+        <ul class="lista-check">
+          <li>Emissão por videoconferência</li>
+          <li>Sem sair de casa</li>
+          <li>Funciona em Windows, Mac e Linux</li>
+          <li>Suporte na instalação</li>
+        </ul>
+        <a href="#compra" onclick="preparaCompra('PF')" class="btn btn-linha btn-bloco">Comprar CPF</a>
+      </div>
+
+      <div class="plano destaque">
+        <span class="tag">PARA EMPRESA</span>
+        <div class="brinde" style="margin-bottom:8px">🎁 Grátis nos planos de contabilidade</div>
+        <h3>CNPJ · Pessoa Jurídica</h3>
+        <div class="para">e-CNPJ A1 — para emitir nota e assinar pela empresa</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">190</span><span class="por">à vista</span></div>
+        <div class="nota">Validade de 1 ano</div>
+        <ul class="lista-check">
+          <li>Representante legal na vídeo</li>
+          <li>Emissão no mesmo dia</li>
+          <li>Nota fiscal liberada na hora</li>
+          <li>Suporte na instalação</li>
+        </ul>
+        <a href="#compra" onclick="preparaCompra('PJ')" class="btn btn-ouro btn-bloco">Comprar CNPJ</a>
+      </div>
+    </div>
+
+    <!-- ---------- FORM DE COMPRA (preenche sozinho) ---------- -->
+    <div id="compra" style="max-width:820px;margin:44px auto 0;scroll-margin-top:90px">
+      <div class="sec-topo" style="margin-bottom:8px">
+        <h3 style="font-size:22px;margin-bottom:6px">Dados para a emissão</h3>
+        <p style="font-size:13.5px">Digite o documento primeiro: se você já é nosso cliente, o resto vem preenchido.</p>
+      </div>
+
+      <form class="form-cge" id="formCompra" onsubmit="return enviaCompra(event)">
+        <div class="campo">
+          <label for="cTipo">Tipo</label>
+          <select id="cTipo" onchange="atualizaMascara()">
+            <option value="PJ">CNPJ · Pessoa Jurídica — R$ 190</option>
+            <option value="PF">CPF · Pessoa Física — R$ 160</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="cDoc">CPF / CNPJ</label>
+          <input id="cDoc" required maxlength="18" autocomplete="off" placeholder="000.000.000-00" onblur="buscaCliente(this.value)">
+        </div>
+        <div class="campo largo">
+          <label for="cNome">Nome / Razão social</label>
+          <input id="cNome" required autocomplete="off">
+        </div>
+        <div class="campo">
+          <label for="cEmail">E-mail</label>
+          <input id="cEmail" type="email" required autocomplete="off">
+        </div>
+        <div class="campo">
+          <label for="cTel">Celular (WhatsApp)</label>
+          <input id="cTel" required autocomplete="off" placeholder="(69) 99999-9999">
+        </div>
+        <div class="campo" id="campoRep" style="display:none">
+          <label for="cRep">Representante legal (CNPJ)</label>
+          <input id="cRep" autocomplete="off">
+        </div>
+        <div class="campo" id="campoRepDoc" style="display:none">
+          <label for="cRepDoc">CPF do representante</label>
+          <input id="cRepDoc" autocomplete="off">
+        </div>
+        <div class="campo">
+          <label for="cCep">CEP</label>
+          <input id="cCep" maxlength="9" autocomplete="off" onblur="buscaCep(this.value)">
+        </div>
+        <div class="campo">
+          <label for="cNum">Número</label>
+          <input id="cNum" autocomplete="off">
+        </div>
+        <div class="campo largo">
+          <label for="cEnd">Endereço</label>
+          <input id="cEnd" autocomplete="off">
+        </div>
+        <button type="submit" class="btn btn-ouro">Enviar e receber o PIX</button>
+      </form>
+      <div id="avisoPreenchido" style="display:none;margin-top:14px;font-size:13px;color:#4ED896">
+        ✓ Encontramos seu cadastro — os dados foram preenchidos.
+      </div>
+    </div>
+
+    <div class="passos" style="margin-top:52px">
+      <div class="passo"><h4>Escolha e pague</h4><p>CPF ou CNPJ. Pagamento no PIX, na hora.</p></div>
+      <div class="passo"><h4>Envie a CNH</h4><p>Uma foto do documento e a selfie de confirmação.</p></div>
+      <div class="passo"><h4>Agende a vídeo</h4><p>Você escolhe o dia e a hora. Leva 10 minutos.</p></div>
+      <div class="passo"><h4>Use na hora</h4><p>O certificado fica pronto e você já pode assinar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EMISSOR ================= -->
+<section id="emissor" style="background:var(--carvao);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">SERVIÇO 03</div>
+      <h2>Emissor de nota fiscal</h2>
+      <p>Um sistema só, todas as notas. Emita em segundos, do computador ou do celular — e a contabilidade recebe tudo automaticamente.</p>
+    </div>
+
+    <div class="logo-em" style="max-width:820px;margin:0 auto 30px">
+      <div class="em-selo">CGE</div>
+      <div class="em-txt">
+        <b>CGE SISTEMAS</b>
+        <small>PLATAFORMA DE EMISSÃO FISCAL</small>
+      </div>
+      <a href="https://appemitta.cgecontabil.com.br/login/" target="_blank" rel="noopener" class="btn btn-ouro">Acessar o emissor →</a>
+    </div>
+
+    <div class="grid2" style="max-width:980px;margin:0 auto">
+      <div>
+        <ul class="lista-check">
+          <li>NF-e, NFC-e, NFS-e, CT-e, CT-e OS e MDF-e</li>
+          <li>Integrado com a sua apuração</li>
+          <li>Sem instalar programa: funciona no navegador</li>
+          <li>Cancelamento e carta de correção</li>
+          <li>Relatórios de faturamento prontos</li>
+          <li>Suporte com quem faz a sua contabilidade</li>
+        </ul>
+        <a href="https://appemitta.cgecontabil.com.br/login/" target="_blank" rel="noopener" class="btn btn-linha mt">Entrar no sistema</a>
+      </div>
+      <div class="planos" style="grid-template-columns:1fr">
+        <div class="plano">
+          <h3>Essencial</h3>
+          <div class="para">Emissor no navegador</div>
+          <div class="preco"><span class="moeda">R$</span><span class="val">89,99</span><span class="por">/mês</span></div>
+          <div class="nota">NF-e, NFC-e, NFS-e, CT-e e MDF-e</div>
+        </div>
+        <div class="plano destaque">
+          <span class="tag">EMISSOR + APP</span>
+          <h3>Profissional</h3>
+          <div class="para">Emissor + aplicativo no celular</div>
+          <div class="preco"><span class="moeda">R$</span><span class="val">99,99</span><span class="por">/mês</span></div>
+          <div class="nota">Emita de qualquer lugar</div>
+        </div>
+        <div class="plano">
+          <h3>Premium</h3>
+          <div class="para">Emissor + app + maquininhas</div>
+          <div class="preco"><span class="moeda">R$</span><span class="val">119,99</span><span class="por">/mês</span></div>
+          <div class="nota">Cartão integrado à nota</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="text-align:center;color:var(--suave);font-size:13.5px;margin-top:30px">
+      Cliente de contabilidade da CGE? O emissor já está incluso no seu plano — entre com o mesmo e-mail.
+    </p>
+  </div>
+</section>
+
+<!-- ================= PARCEIROS ================= -->
+<section id="parceiros">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">SERVIÇO 04</div>
+      <h2>Seja parceiro da CGE</h2>
+      <p>Um pequeno investimento, um painel com tudo na mão e comissão que se acumula mês a mês. Com o plano de carreira, vira renda principal.</p>
+    </div>
+
+    <div class="planos" style="max-width:920px;margin:0 auto 42px">
+      <div class="plano">
+        <h3>Consultor</h3>
+        <div class="para">Começou agora</div>
+        <div class="preco"><span class="val">20<span style="font-size:20px">%</span></span><span class="por">de comissão</span></div>
+        <div class="nota">Material pronto e painel do parceiro</div>
+      </div>
+      <div class="plano destaque">
+        <span class="tag">NÍVEL 2</span>
+        <h3>Pro</h3>
+        <div class="para">A partir de 15 clientes ativos</div>
+        <div class="preco"><span class="val">25<span style="font-size:20px">%</span></span><span class="por">de comissão</span></div>
+        <div class="nota">Material personalizado e suporte prioritário</div>
+      </div>
+      <div class="plano">
+        <h3>Estratégico</h3>
+        <div class="para">A partir de 30 clientes ativos</div>
+        <div class="preco"><span class="val">30<span style="font-size:20px">%</span></span><span class="por">de comissão</span></div>
+        <div class="nota">Campanhas conjuntas e condição especial</div>
+      </div>
+    </div>
+
+    <div class="grid2" style="max-width:980px;margin:0 auto;align-items:start">
+      <div>
+        <h3 style="font-size:20px;margin-bottom:14px">Seu painel de parceiro</h3>
+        <p style="color:var(--suave);font-size:14px;margin-bottom:18px">
+          Você cria login e senha na hora. Dentro dele acompanha tudo o que vende e quanto tem para receber.
+        </p>
+        <div class="painel-mini">
+          <h4>Controle do parceiro</h4>
+          <div class="pm-grid">
+            <div class="pm-item"><b>Comissão acumulada</b><small>soma até o pagamento</small></div>
+            <div class="pm-item"><b>Certificados vendidos</b><small>por mês e total</small></div>
+            <div class="pm-item"><b>Contabilidade vendida</b><small>clientes ativos</small></div>
+            <div class="pm-item"><b>Emissor vendido</b><small>por pacote</small></div>
+          </div>
+          <p style="font-size:12.5px;color:var(--suave);margin-top:14px">
+            Pagamento no último dia do mês seguinte, de tudo o que foi confirmado — em um só PIX.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="font-size:20px;margin-bottom:14px">Criar meu acesso</h3>
+        <form class="form-cge" style="margin-top:0" onsubmit="return enviaParceiro(event)">
+          <div class="campo largo">
+            <label for="pNome">Seu nome</label>
+            <input id="pNome" required autocomplete="off">
+          </div>
+          <div class="campo">
+            <label for="pDoc">CPF</label>
+            <input id="pDoc" required autocomplete="off" placeholder="000.000.000-00">
+          </div>
+          <div class="campo">
+            <label for="pTel">Celular (WhatsApp)</label>
+            <input id="pTel" required autocomplete="off" placeholder="(69) 99999-9999">
+          </div>
+          <div class="campo">
+            <label for="pEmail">E-mail (será seu login)</label>
+            <input id="pEmail" type="email" required autocomplete="off">
+          </div>
+          <div class="campo">
+            <label for="pSenha">Crie uma senha</label>
+            <input id="pSenha" type="password" required minlength="6" autocomplete="new-password" placeholder="mínimo 6 caracteres">
+          </div>
+          <div class="campo largo">
+            <label for="pCidade">Cidade / UF</label>
+            <input id="pCidade" required autocomplete="off" placeholder="Vilhena / RO">
+          </div>
+          <div class="aceite">
+            <input type="checkbox" id="pTermo" required>
+            <label for="pTermo" style="text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:400">
+              Li e aceito o termo de adesão do programa de parceiros e a política de comissão.
+            </label>
+          </div>
+          <button type="submit" class="btn btn-ouro">Criar meu acesso</button>
+        </form>
+      </div>
+    </div>
+
+    <div style="max-width:980px;margin:38px auto 0;background:var(--grafite);border:1px solid var(--linha);border-radius:14px;padding:22px 26px">
+      <b style="color:var(--ouro-claro);font-size:14px">Cliente que indica também ganha:</b>
+      <span style="color:var(--suave);font-size:13.5px"> ao fechar negócio você escolhe entre <b style="color:var(--texto)">2 certificados digitais</b> ou <b style="color:var(--texto)">1 honorário de desconto</b>.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PLANOS ================= -->
+<section id="planos" style="background:var(--carvao);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">PLANOS</div>
+      <h2>Preço claro, sem surpresa</h2>
+      <p>Mensalidade fixa. O imposto você paga ao governo, não a nós. E todo plano já vem com os brindes.</p>
+    </div>
+
+    <div class="planos" style="max-width:1000px;margin:0 auto">
+      <div class="plano">
+        <h3>MEI</h3>
+        <div class="para">Fatura até R$ 81 mil/ano</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">159,99</span><span class="por">/mês</span></div>
+        <ul class="lista-check">
+          <li>DAS mensal em dia</li>
+          <li>Declaração anual (DASN-SIMEI)</li>
+          <li>Emissor de NF-e incluso</li>
+          <li>Atendimento no WhatsApp</li>
+        </ul>
+        <a href="#proposta" class="btn btn-linha btn-bloco">Começar</a>
+      </div>
+
+      <div class="plano destaque">
+        <span class="tag">MELHOR ESCOLHA</span>
+        <h3>ME · Simples</h3>
+        <div class="para">Comércio ou serviço · até R$ 30 mil/mês</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">499</span><span class="por">/mês</span></div>
+        <ul class="lista-check">
+          <li>Apuração do Simples Nacional</li>
+          <li>Folha e pró-labore</li>
+          <li>Emissor de NF-e incluso</li>
+          <li>Balanço trimestral</li>
+        </ul>
+        <a href="#proposta" class="btn btn-ouro btn-bloco">Começar</a>
+      </div>
+
+      <div class="plano">
+        <h3>EPP</h3>
+        <div class="para">Faturamento acima de R$ 360 mil/ano</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">599,99</span><span class="por">/mês</span></div>
+        <ul class="lista-check">
+          <li>Balanço mensal</li>
+          <li>Planejamento tributário</li>
+          <li>Reunião mensal</li>
+          <li>Suporte prioritário</li>
+        </ul>
+        <a href="#proposta" class="btn btn-linha btn-bloco">Começar</a>
+      </div>
+    </div>
+
+    <div style="max-width:1000px;margin:32px auto 0;border:1px solid var(--linha);border-radius:16px;padding:26px 28px;background:var(--grafite)">
+      <h4 style="font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ouro-claro);margin-bottom:16px">O que vem de brinde em qualquer plano</h4>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+        <div style="display:flex;gap:12px;align-items:flex-start">
+          <span style="font-size:20px;line-height:1">🎁</span>
+          <div><b style="font-size:14.5px">Certificado digital A1 · CNPJ</b>
+          <div style="color:var(--suave);font-size:13px;margin-top:2px">O certificado da empresa, grátis, no primeiro ano do plano.</div></div>
+        </div>
+        <div style="display:flex;gap:12px;align-items:flex-start">
+          <span style="font-size:20px;line-height:1">🎁</span>
+          <div><b style="font-size:14.5px">Abertura da empresa gratuita</b>
+          <div style="color:var(--suave);font-size:13px;margin-top:2px">Honorários de abertura não são cobrados. Em até 10 dias úteis.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPROMISSOS ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">COMO TRABALHAMOS</div>
+      <h2>O que você pode cobrar da gente</h2>
+      <p>Compromisso escrito, não promessa de propaganda.</p>
+    </div>
+    <div class="depos">
+      <div class="depo">
+        <div class="est" style="letter-spacing:.14em;font-size:11px">PRAZO</div>
+        <p style="font-style:normal">Imposto do mês enviado antes do vencimento, todo mês. Se atrasar por nossa causa, a multa é nossa.</p>
+        <div class="quem"><div class="av">01</div><div><b>Guia sempre em dia</b><small>Apuração enviada com antecedência</small></div></div>
+      </div>
+      <div class="depo">
+        <div class="est" style="letter-spacing:.14em;font-size:11px">RESPOSTA</div>
+        <p style="font-style:normal">Dúvida respondida em até 1 dia útil, no WhatsApp, por quem cuida da sua empresa — não por robô.</p>
+        <div class="quem"><div class="av">02</div><div><b>Atendimento direto</b><small>Sem central de atendimento</small></div></div>
+      </div>
+      <div class="depo">
+        <div class="est" style="letter-spacing:.14em;font-size:11px">TRANSPARÊNCIA</div>
+        <p style="font-style:normal">Você vê seus pedidos, certificados e vencimentos pela área do cliente, quando quiser, sem pedir para ninguém.</p>
+        <div class="quem"><div class="av">03</div><div><b>Acesso aos seus dados</b><small>Área do cliente liberada</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="proposta">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">PROPOSTA</div>
+      <h2>Peça sua proposta em 1 minuto</h2>
+      <p>Preencha os dados do seu negócio. A gente responde com o plano certo, o valor fechado e o prazo — sem compromisso.</p>
+    </div>
+
+    <form class="form-cge" style="max-width:760px;margin:0 auto" onsubmit="return enviaProposta(event)">
+      <div class="campo largo">
+        <label for="prNome">Nome ou razão social</label>
+        <input id="prNome" required autocomplete="off">
+      </div>
+      <div class="campo">
+        <label for="prDoc">CPF ou CNPJ</label>
+        <input id="prDoc" required autocomplete="off" placeholder="000.000.000-00">
+      </div>
+      <div class="campo">
+        <label for="prTel">WhatsApp</label>
+        <input id="prTel" required autocomplete="off" placeholder="(69) 99999-9999">
+      </div>
+      <div class="campo">
+        <label for="prEmail">E-mail</label>
+        <input id="prEmail" type="email" autocomplete="off">
+      </div>
+      <div class="campo">
+        <label for="prCidade">Cidade / UF</label>
+        <input id="prCidade" required autocomplete="off" placeholder="Vilhena / RO">
+      </div>
+      <div class="campo">
+        <label for="prSituacao">Situação da empresa</label>
+        <select id="prSituacao">
+          <option>Quero abrir a empresa</option>
+          <option>Já tenho e quero trocar de contador</option>
+          <option>Já sou cliente, quero outro serviço</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="prFatura">Faturamento mensal</label>
+        <select id="prFatura">
+          <option>Até R$ 6.750 (MEI)</option>
+          <option>Até R$ 30 mil (ME)</option>
+          <option>Acima de R$ 30 mil (EPP)</option>
+          <option>Ainda não comecei</option>
+        </select>
+      </div>
+      <div class="campo largo">
+        <label for="prServico">O que você precisa</label>
+        <select id="prServico">
+          <option>Contabilidade completa</option>
+          <option>Contabilidade + emissor de NF-e</option>
+          <option>Contabilidade + certificado digital</option>
+          <option>Somente certificado digital</option>
+          <option>Somente emissor de NF-e</option>
+        </select>
+      </div>
+      <div class="campo largo">
+        <label for="prObs">Alguma observação?</label>
+        <textarea id="prObs" placeholder="Ex.: tenho 2 funcionários, emito nota de serviço..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-ouro">Receber minha proposta</button>
+    </form>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--carvao);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">DÚVIDAS</div>
+      <h2>Perguntas frequentes</h2>
+    </div>
+
+    <div style="max-width:820px;margin:0 auto">
+
+      <details class="faq-item" open>
+        <summary>Quanto tempo leva para abrir minha empresa?</summary>
+        <p><b>Até 10 dias úteis.</b> E se você tirar o certificado digital A1 ainda na abertura, o prazo pode cair pela metade — o certificado evita etapas que dependem de documento físico e assinatura presencial.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Preciso trocar de contador? Como funciona?</summary>
+        <p>Não. A CGE pede a documentação do contador atual e faz a migração. Você não paga nada pela troca e não fica sem atendimento em nenhum momento.</p>
+        <p><a href="#proposta" style="color:var(--ouro-claro);font-weight:600">Falar com o contador e começar já →</a></p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Quais regimes de tributação vocês atendem?</summary>
+        <p>Simples Nacional, Lucro Presumido e Lucro Real. O regime é definido na abertura conforme a sua atividade e o faturamento — e revisado todo ano.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>O emissor de nota fiscal é pago à parte?</summary>
+        <p><b>Não.</b> Em todos os planos de contabilidade o emissor já vem incluso — MEI, ME e EPP. Você só paga separado se quiser o emissor sem ter a contabilidade com a gente.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>O certificado digital vem incluso?</summary>
+        <p>Sim. Todo plano de contabilidade inclui o <b>certificado digital A1 do CNPJ</b> no primeiro ano. Se precisar também do A1 de pessoa física, ele sai com valor reduzido.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Preciso ir no escritório para atendimento presencial?</summary>
+        <p>Não. O atendimento é 100% digital e atendemos clientes em todo o Brasil. Se preferir, também marcamos uma reunião por videoconferência.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Como funciona o programa de parceiros?</summary>
+        <p>Com um pequeno investimento você se torna parceiro e garante uma renda extra: comissão sobre tudo o que indicar, acumulada mês a mês. Com o plano de carreira — 20%, 25% e 30% — isso pode virar sua liberdade financeira.</p>
+        <p><a href="#parceiros" style="color:var(--ouro-claro);font-weight:600">Criar meu acesso de parceiro →</a></p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Cliente que indica ganha algo?</summary>
+        <p>Ganha. Ao fechar negócio você escolhe entre <b>2 certificados digitais</b> ou <b>1 honorário de desconto</b>.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>O certificado digital é aceito em qualquer lugar?</summary>
+        <p>Sim. É emitido por Autoridade Certificadora credenciada à ICP-Brasil, com validade nacional — Receita Federal, prefeituras, bancos, eSocial e assinatura de contratos.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="faixa" style="margin-bottom:52px">
+      <div>
+        <h3>Fale com a gente agora</h3>
+        <p>Resposta em minutos no WhatsApp, de segunda a sexta, das 8h às 18h. Sem robô: quem responde é a equipe do escritório.</p>
+      </div>
+      <a href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Vim%20pelo%20site" class="btn btn-zap btn-lg" target="_blank" rel="noopener">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.1 15 3.7 13.5 3.7 12c0-4.6 3.7-8.3 8.3-8.3s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+
+    <div class="rod-grid">
+      <div>
+        <a href="#" class="marca" style="margin-bottom:16px">
+          <div class="selo">CGE</div>
+          <div><b>CGE CONTABILIDADE</b><small>GESTÃO EMPRESARIAL</small></div>
+        </a>
+        <p class="suave" style="font-size:13.5px;max-width:300px;margin-top:14px">
+          Contabilidade, certificado digital e emissor de nota fiscal para empresas de Rondônia e de todo o Brasil.
+        </p>
+        <p class="suave" style="font-size:12.5px;margin-top:14px">
+          Hamilton Alves de Sousa<br>CRC/TO 004878/O-7
+        </p>
+      </div>
+
+      <div>
+        <h5>SERVIÇOS</h5>
+        <ul>
+          <li><a href="#contabilidade">Contabilidade</a></li>
+          <li><a href="#certificado">Certificado Digital</a></li>
+          <li><a href="#emissor">Emissor de NF-e</a></li>
+          <li><a href="#parceiros">Programa de Parceiros</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>ATENDIMENTO</h5>
+        <ul>
+          <li><a href="https://wa.me/5563992856647" target="_blank" rel="noopener">(63) 99285-6647</a></li>
+          <li><a href="mailto:cge.emitta@gmail.com">cge.emitta@gmail.com</a></li>
+          <li>Seg a sex · 8h às 18h</li>
+          <li><a href="#meus-certificados">Meus certificados</a></li>
+            <li><a href="https://appemitta.cgecontabil.com.br/login/" target="_blank" rel="noopener">Acessar emissor</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>ONDE ESTAMOS</h5>
+        <ul>
+          <li>Vilhena · Rondônia</li>
+          <li>Araguaína · Tocantins</li>
+          <li>Atendimento em todo o Brasil</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rod-base">
+      <div>© 2026 <b>CGE Contabilidade e Gestão Empresarial</b> · CNPJ 19.819.476/0001-87</div>
+      <div>Certificados emitidos por AC credenciada à ICP-Brasil</div>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Vim%20pelo%20site" class="zap-flut" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.1 15 3.7 13.5 3.7 12c0-4.6 3.7-8.3 8.3-8.3s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+</a>
+
+<script>
+const DADOS_CGE = `AQxjad8a-G4f:pcoWT+saGKT+vw9Q:zFWbcTGktApdfrUfv3rGuwdjx5HscWyVayOSFlG7tOYUjQOmH8pq+cE4pMqzxhOMskIoNeEE6piSVAIpPvrSP7UULNJGgxpvr/OwjDhGyTWGfErrGOv2wk8aHVwxNKpYRLw8Y5oLnqG0SYWwrhJopyc3hSlaeeBW7pHJGYpi6hvWkHfxc3+wohojI0PUtSN0+p1aboYmhmmkv4v9neoI5KRd0SEsr5Aj5fHMOhdVs9yuWMShKsUBv5sphaIlpj1teLkJxpKPY53tqTvNa6pR0WXNPox6oDosQ+3yl4+qsBrdeQYStO1AYUvXvCH2XD5v27CgLJpsW2fKGlLO2p3qE3sSUvQdMSB4T5jYV6aqY4mSGVjmzeIoCYX7wHRD//hZ99WZmMgoShBYbvEHuYfdXVK3vBwtGhu3KSGb0kmchlbNesWM:iLF6iCha5WVtaMDkE9Y1bw==
+jn2_WkOttCJt:b+3Iiungz/E10U1X:nQxE2SO2tWk6qywDjGf2iXSJHTr+APylSSyb73wYfUHRxc72Z6oC+/T+NMcFMCupJR3jPu7Agx5fWLIQgsIpiwD7GzyXLJSGv/f5pviUNrfbAx3bQjOOOV1nvhxF12yOq/N+3h0D10WKpwgd1GQnoblLidet2PicyrLFt4AAVklFEAllKWSw0tBe5S8RlmBoRSPC2ucUmeDP2LPhoL0CNWfCvVkNurdD93lT5ffKcUp6CLEKnglTDKlW0RU4Ay6vaCzO5/EnoTcFEVbc:4muUkfEAfLDAVVisAABnFQ==
+hEkP-nr3p_Fg:VbqK5bUX7bXyJ4g2:9Y2rpXsu3WflE+g2ig0qhbCUScaqYsESJ7taMzSTh5o1P2wP8rHq6i5JnY+SATI2r2741GxQhI+rxHlifpB8ZdeGRpMgmjz1VjE/UMhLHttjqU8E58VZ/valHfRFvhj/ngfSNHbNyyF6L+nawo9HhktEHyrN1hAF5p/lTySreLJC5ViGLfOOEAhLzia18m5XdBDuggkogKQsCw/IneDZ1DELejZ51pR5HvAiO4EbeRdLk3itrI0LMjD6yaqAIBAXqy7Rq0+bwgU20BY2l6ufeX0bcF4PFAgQu1P8+3rcV7HqJ+mEAjGOAgWFUKo76I2fZA==:yt+/Yx/skNa4T3RmwKkRvg==
+KW-lAmvrJOaK:hGaZ6N8iMxtqEyLu:CF6SD5cbnt0RTQpvRt7khtMzNicy4Foqo7cPGlklMyn1ZKFNeYqyVnXF84CzS44g0zhkKlr+0jOoHhPkQt/XptjGBCCdXK1uRHvu5KKsUJLTSHk6fKyOCdbLeBN9/m8UlF3QXfnnLKe0KbaC1Ymtt+uwKdscRVNUSGVvTrkq4xZ4rVaqnwlDJIHiRZYcnz1+Kz9Yy7Bo1Xkd:87fMlASWrduxvpO5RjYWZA==
+K80xqygVTBHX:SdrPPut5/xUmXXzD:OMlgzc6iuMEgvQF4BnVENXYdZHlH8Xmt8IsnunHC8iCwm6dZfa5ElanVRMnDGjnugcLABDtpeYG/aIjIXw3aWzPEv+9D1mrpxil10iwJ8VARV+kA83ACfqLvMCHIp75HxZUlq7CA6Ua+KjaIAOZyVHwhlMQzgZFNfK4Sd19xaSNnfd4RCSGya4cGM8hCrTh5PYRB9CA=:/fB+DSXK8WSP2dw/mcNY7w==
+uBy0PzWtuaMH:6iFIVRCRFvy2qX3O:ngcNAcCI93eD1pJRMQCpgvbkB1euDzJc/73n9dVYVnnQaXWgTPniCLf6yybjCJqnLKUaFcMlORZPy0FmdFrSS1L1GTAgNVxZEnkXKi7q8CJ5h5FbGo7KMo9Cd5soxxpa4tdvG2ja1kvAJaszO88G+SYjsqbHtVzPpOUQCKnO7vauaeSiOeIe+dW79GMDxKMFF81rH6jCOTkZde0TEp9p4bgAGsGSz4qumz0IvHBJ8M537fTtl6WsocX4Wkg9+ht7YadS3rBFqcXlvJ4L0Utphes/MhXjcPDb5ifcBk/F77bR8FtRLArJ5Fm62wwW5VfhEfeVaT6pY8E7zFzQ:KObg5uifiVJ14USuzXeuDQ==
+aDWXyu3UHh-F:lx+jNatRIX2rPg45:VhbQEUapmS0hn7gY6syrIKoPQMYA1YMEUvDI1eB69xOGGWnGqus01LChuVXvIkgMPJD8ECWU3tnLS8G8yTaX6pDvWI2O30iCp+dIev0q+jycV2Yjz/x2Wv8jlJSFB9/bpFypZ55C9X5WvOTg1vok4+FpRMiX1qs/Xg2qQRON5W0zNKvVV2NdVUQYCS9Xc8TPwF8kLhLTzP5f4j4nBiyLp/v0uMZMjFhZgkrSVTbgwjACmrSLyP+l1Z3KS4+cSnTbQ9h1il8mFtn9foS0FVKA/jeB79PMN1PApkJrNPA41eBookUp594DpZfQGBF7Pd6HkP9UKbSNYgz/xPdKQUIaleknf+54Y+hgIVDbLGL9SodziWPlYbfIlLw6kpdDNPucv33ZyvwSrjzUkNETFg==:xPYD/DExENVPXfdgm7s0xQ==
+sVg9CCPfS5NZ:kAz5cN5evd26Awk+:4wc4MhiGMtJUi4xdGvKf7+NGwDpcdf1NXILO+sUX3dTwltxIT7JdrVs3OB3YJax9jBafu9zTqj2vv0ncO8U01BozsiosDfsEK/IddrA2yAwTL/rMfPqGTWh79WjURr77C3CsmFYWFhvVov6qOZcuUzv209NU1nuvUsCmTZ8UZCDjjm64JvHZ6CksO9kDSVxpGuQVU9jqWWffCoJJMiQkNJPdbF8RzT4MaXlhZGY6ug+P91yHuqzydgdwiWqTGdqpSEPcGlsaSuYJxTgHRe1OtbK1yTYtB7Da5RLKFJhIE+7CL4pCoD4cvw0+apmtCeKp7HIPKfsenikA489c:oyQyM4ZWGi/dRTg2kaj4zQ==
+QuJdHti-4yk6:2k+wAsNqxU0UFo5J:XRzCgwGHtpW5LgHWxLu3xnTSdIeVlXl1+d1G44/FZ+hbvJmYTBtfskDqLbJvUgfevCFzTMZub+RnnAyfksQ2Pr06nDgMHt7EoRAhZkdTNNTqnpl/eMdBHSNbElFPb89mHPTPYpW20ZjJxfjFLkCpX4YwXBFXG+5RTpsu7aJ6EcnLbnZtXcx+UdDNknkN2SN1f18=:I39KViHEPs7HTv81lC0x3w==
+OaGBi5oaC0iV:J7ykFhfB7UBIMm2H:3QxyIba6t7FZ1tnrHEgSSHRQbMu0r94grT/wv3cw3kz0t89juCtJ8uZ6ZN2QU23lOc7F0Ao8SACx3tEI5CUswWfS/24QAYiPeH9CPyGxxzPcPkmXIrFMs6uPh/jGg9il9MPF4CRyZ93jahZiyX+g75VPO8mQ6Q9lHG6aWbiB52J+x2Vm8rz5eLSiczHzwGc0JrZjdID+fASVVOFSHeC5xqCDz+oWNxOtrzEvLJXEcVwYb5EtR9jpw27G8nyMTUaNoqcQk2SMZ9DvNDUqYN6pnH6oJ7pN6/6tlONRG1B0t7xOjLz5nA==:h3qufFNOBhhGC7AwrN3OGg==
+I0RdH_mcRS2i:B2CjegCTBtk9DeJc:q3VG46pS0/nvk5LDJD4I/Bds0FpWtgye0a5BMOsXNzYy81QQ1zvY1byMZuxYWIAXwP277LufZScxIdGlGwX+jXDKY4rjQGREZaL+yzbxyHTZgXTs/aFxsV/c7iqiwc2X9tyPMAgqOOHrjsmec5rl0LpA1aM2nMaaQ43EJO3jQ5KOgGG4jLnfdxEkKBexfEuclXVD79TbEpDrcZXYKFfJC6eUuk00aNUcMs1ebWzSczg2DOXy1eibg9MZ8nD/qn+IQe+Mw2NKT628IMrm7sichVgA+hIjz7QTHYZkOKYfEG1oXIDq1lZbkBlP9z9pqd2X5w==:xgCjjPsH6VCcY7fkpj7u9A==
+H2GxIV-aBi8Q:X1C/wxkiRG+WjoYo:T7NxH/8uL1qNIMzs8hfnO6R19oFCir98bDfl7NHATXhYEo2YNNqOwkv7FJOdtjVk5ksnF++XXpbiTPjjQHQpEYP0X4tZ+bN9XdAdwCgJp+4esZauIYNRXsEkMZALCisL01cKMfxBkWuPrrev1eIJHT7J5g4GlJGyEHTXyFIrAPJoX6VIhSughgXL27oRtSvA7J5HI+d9lsWpeYSRGOWr5qUqVFNc+AUJjyXrUVpJI4JKJzcBX1v9vZm0UduAcsvpqxYnsrSqkf3MLs8Xv+awJCRtQXZVb2UGJeWwjUhEye0YtCfYIHGgw3u+MjDaPkTP9RCTLDEEy9mbQN7JHJWiGmCN9PKeOk2EpbdaUFSD//c4qRM8oXV6baoTpVb9cW9Mss+dsCYPMBBnREP2vuHN8eheYaxz:7+tGVa9CkJ9Yo+XH0kNBKw==
+VJzV21MJz-sn:PKSuq+1MwaitP3NP:OCnjxTjl7neV3U4qSifW9bue8PEPnR0AakPUG5fgFq2D4iHd8AWWHTh6ujWSX7UK8bfLo1qzUokGe3G0UewJVXKYxSVT2jPjg/I/vM1JpC/f4CmHEqf0/Wi1i5ywgejs6lKZWVwe0sUWV1mKfMvkOoHjLgWEQfnQ2umvMn4AF/Q1yND2VWptSoffmNRLSKBxPxcc1MLkcbS5xxu0CivrP/IuaLL1rNDQlJHmSbp0RMRw10rdXsFNQtoRjT7s:Ut87od15lp59fwjiFzGrTg==
+146-yhE_SJqJ:DsF2rKghqSaa7ora:SyQk6tkpQrUprX61GMoW8tXE1xnJXIjP6Im4BW0f8DxuYPgJaXiYGqEHM9IPPE2FAuMZyPfJhFizRXCaLg7B9do4pr/zMxTxL9nqvLfRhpxXyw4favoqgMb0YnWiSIvD0k6zz6DNgsdFZeH87nvFVZ0pkROVlSP0AfxwKTy50p9qSHy4g7AuYiKMbmHMHIQTKRkbaJeSdSb0BrGKDLTmHWK5puja2tQEJlGb4Tj6LOcEQOxR0Tk/u8LcHd2ht61keKV3iM71woKvvaxLwpMdN9YCqpuNvEof/oKYbFZ8AFwALG6CjdKG2K9VEWUeX9czQ54fxVVGBIkU2KYwp7Zew1xbah029F8yudH06Gw14Ijp8WH8S26C0Vb4upAl:OUERfP5t4blADJhMQfMgRQ==
+OItKmzN5bjmV:s6uJubOAwF4G/UAo:j4K7NKs8sQawtnKoxRfD4YnaHOWOT0olcUJFdYxtWi2pBBHNVlXqda++aSOHrirlCOnLJOQAFBP3+MIQmXG82Pu+PGkyHdXHPY8qTxFWd7avuQUcrb1vv+7XPGfT/V/wmRVaT7sr78OyzyuP2NzAOyhIY9a2mvaNVuPHgAQaUZ8kOaJFqNC7dCn7VlkFK+/c74eC8zs/wL4jufpoSg+IIleZoMuiSLUs8KKZJgMq6Xm3AMwcem0ewNEOazZHk4FvniqlwZv0E8KT1RWfg+nMgxNZ4DjTzUjxmxea5YBvCc8Xuy/uz7RKmYgiJq8T:G33RUB6pqZIDwjn9jzhWbw==
+h87SgnhrpKhD:8mf/T2NhW8Sf3o+/:IfhxJmqi5ZhJmRWb6P2v7toAGxGNIRVnes1KOZaKpANfcZSkwD58Bavih+rMFmDdpDKsZT2IrGMwpgs+9KgCjV4hMJsPBnq6yyzqpcJyz78kROEbLbms1ZrSj7oReQW56woKvSQ7i/swPo8okkSmluIhWg4HGeutvy6vGO/ph0U3lgRb0eAfcTjxHKXLysq2XJXn5/Bip93KS2IEZbaQ0REd22ocU1JQk8HOnA9VccMhgF9YMg8zTCVOnWlyh17CL3+0ZFIdld1za0BaILWCJM3eX30TyseFKE4U6ecktybNCJ1vIrwpB7pZExDEObPEkArVY5ZGvPPj8kQfbd4Guk5GxhK3:uwVx5Pa8UXnI094kP8A+Wg==
+LgPJzCqJzdC6:hb17t1PLsxvvflo6:7ZyUxAhCMUncl1dQeSInI0nAo+kOSopFCOZvFVldKmHqxNFhzoTIhYnb9PpsatFEePQq5hxabDbqPnYcSJSfIuM07uqzVYN1VbjNeJX0d+5X8dZ7Rs5jSqjoxZkgyzn0ESYxV75L0fJ5ReQJsrolEqjjJx+P18Gur/r4q4C+ReK9deZzIbJvdqmkeY2Wi+6hFDHi4w9k08wwhN7RnfBj6MqG1mazIzGUDVMTwkrm51Kyx5Hf8y+rePtq0V4b3F4GyWk7cuLRr2A75dLCjnpzFgXINf4prrsalC/7unLfCooF1Rvsi4qkErFZ6fE6STOdmz0beA==:sQBmqzFgTvMJGB9XjUMMWA==
+sWRNCMxKX_vE:musZyjh3f5qBMp7u:/KlBp/4LFv5dVTGGG9ee0zNJ2cPbRrL716pvuwhPLsM2KABID3flAVTELbvx4yfmGiVbCT5E1O2SRCxJjQZhDVlragchaErttU/uQxjkuUVERp7htW3yHO3pMTNgIPlZ1HJq34HsdWVXEaIYal4vdIVNoTE+qKxktzWItNftl+3YXwWEGPUP++ai4RIMDIwtSYhN/KkWQm872uYnEySzdxCw8sysrw9PWQy7HeC3R7z5mKx5fXhePajHU82+Rz/wZqCaGyWSidGtgbpsPHqSTwK2IyNHuhp94cs+wzMmgIhkZoH3Aq52By0clrSmHzfPsRxbJIWlv/DN+mM/yD5MBM8/VRLGAquVS1ttuIjEM8G74tCsTgmclVQgIy6aqBQmNd0w7Rxn8+XZbe6T9OywS56iBYWR4BVgClZ5cqyt/rX1xBSs+T+vIdGO3UticRaZb7pwpiiMpTo=:Fv1p+SWUf5vbz7gX6KxIYA==
+h9KOqnR0cFni:p6Ep8fRkX/dBPHp4:BhggXdjrCa9KV5MfAP1JF5ghQT8rJe/lNjiTCCN8jyoqwB8+xKx5YVYZAMhWKA8jp8Pa9ZTXnr+opwNcTeBIOstUc+YCDbPKgBPmEbxNRuYSxdTB/kzc82rwEReswS6rTH2G3B6IK3tHt5JeGEX2g9LOvozGW5yEhXLYos31WafRwo/whmhOokNsFO7catTLkFadz1qaMkew6I7qqTfTbjz7YVNZVCqpZzZOpwlUmVOFsY9Q0hwQlAob3PJqzQKY/VsypLVOwP+0BRRI1mWYzeI7hliN:Iz5vaXkqhzrv85+JeSC8Ow==
+jy8m9RjIxSIV:O49Xtshk+H87Yehh:wFdsZ203cax79paZNi4IoYTLpRyBQHtUrN7+2C2epQ7/CqMC3iU1i0cf5zLHRPXdNSEf8rhMtscJOh9cgBS3+wQvJhT2DUpVuC02UODGUvZ2J/xrAZQxZnf8Bgd9JEI/W21i1uTDQlz/sRrKj46f4/Yu1mSufvJ4XsXd14UOmzjhghPxCQxAGj/ovewRm1ZYYMJedSwaFijtbtSODo9CZ8JNas/9jP3EJr7ElFsyaZ+yILIH0gBrzEu3pfF7ronpvVl3GvvMRFaab8fBn129:jCqG+55Ejh1lGKHFQwD7Ew==
+0GjzTZ3okXB3:JRgph6LeqdNUWR4I:N3i+bUnQYZKg4FMO9griekzqzRbUlcdiYhRg7hEfSzjC+DE8I4miBDeTvZ3mlSriZS8HjNWYLz/dxQaFWxlaKaOF/1hoDpxoTYxcPlD3vyisImmTSIjfoTGhW1EJc6Xa+PoX3vi/UXF8gYxSlbVVHkF1+n31ptJ28Ra1JusVsJGPQBZKFcp+14aW1kwD6S925sawwr7U+an1KlHU3EgNXPe2iHEnTl3CEuJPvERsskBJt26ukmoVxcqqPhYRUx51gJPqOK3PLdBYQfHoacbleg==:Clv/SHRT5aDS2jtQ3eRBCQ==
+KmfwmeX1PyUo:tXKKUeyyrKFDg0F7:wp9Gejbz5EU1KOpZkYh9NsNO9os3YYVYkg7MYIXsfY3S5sLd7NLdmDcs15bJ4Qti1rBM7AQVxW3/Y+TGZFcwewZ6bJKKg/X9jzovShSXElseoaVMyZcVDmA2foIthjJHS3IP6h1rkjQZ+mayYRblE91L7K68Fnw8dqZt2TwtjvHJZyaYXOIcb7zQIRGXeX4Wh5sTLTJ17j/ZkI2fCgOY5gANZNPKv3xnUpdStGlo4VKq5TZFOBLN4QogK8L+aCiGmCs4BBIiK9GAl4ElvKrj6IqNvtUfJJOPhZfrHWc4ng0uXMAijjYIAxv8miXBdGjGHsPE:bnaJ2vXNjqMdyMHSncm8dg==
+ObgRa8ry0oDE:qGqcvgDrZ4FZi9Qq:vHEWMsfZXlCJEnvjT4mwPs/hY99ws8Jt+/WbBEOyYbZfpcjhrZMW6DfwrNxNATGt92lOkS0Lk/H/KYGewAGCoWr1JIBLux5/DyNNsFg/YerIVdK30m/Lkeau6RLkrtIZREpWV3uG8kIIE0Ewg994k7nOA3s5gAhqqG24d/7WFhACDGOXJp2/5HxI3Hrg36cc4KmKD7t6Al1ktFNyLPQgR7a7zPIgMyNzqO9gw3ErNJ/H1pPosntYOxJFki+Zy05/W2yAxDa+pu/kQywkJcL7KnSCcT6/Sg==:LfzfWEGkUm8TGSFhZNl9vA==
+tUCmK4EVD3ix:IPeGlkkQsIT8alUR:F7tsCBpiFFJNAtgOYJq0IHDyRBgslA43AtzOygF7Lpx6pVN2nslZv8KlPWj28sOp616Y3wi65IOq8MJwYVbAMLAIg75yJepF069I5Hm/mu+kFZ0KJ+p2639JfMAhzaKEkDYVi+em9lgBV6NDJez+hAn8AG2x+1/LSr4CbF7HtlC19BNooKEkOSb0m5uRZ/fjK2Q33FROuHZgykAZEtYwSKlYyIY=:wn7NARkCTTLyryqxymI2NA==
+EPnD6tKdDhyH:y5VrMDlZzHskoNn8:5US0CL1nluDNccIKEf+GizxJQ5DvjPS/DAfDBjInNG3D9qiaQBWlsMu23qO8TeUDhggPYUPtUwF40vSVD27Spmhim+7pF9N7W3kwZE7sK28pixx71m673A8UfvsAKcOvgvElvstJX5TrpoeMWWsk09ev7S/kKxVllAdH07yEeAzsya6vU2zqj4L+mWTfAC/KWgnPKw5MNDlJ40mTscXKuQyt3vq/nASQ/LYkvxhd+0JFAB5XyOop4tyrYqOpHw1Mvmyr/+3CSDFfYBfGNVHDGi4=:tPWUtLs4ZUIz3heuM1Tr0A==
+MI7E3I5vZTU2:V5211wdrcYi5w7nT:UHbXHLOZnFJRJLspLy2FNGTbbhjTgosxuXTuK+LRj3HEINATN3aJwwx528pQpqvwm26eqZyYDP5HNv5U1eDapZQHU1D0fz51lGKJACo1T621HyBxbqh3vy5kk4k2eBNV8jmhRSTGgterbu0RvdqUGXrwp3k670i0tsEV2SlJgqd3VNeQSnbRWMyj/jhwRIcsCx/6cydtmxexqqZ8+yLcHIwl1AHPoiKorqDWTw7vSykq994BGVao5SM9b3ZXqIftUXRHgzze5OHYQpwwY+uuz7jtv+Jg8ZKJSx1LhfwH5KYNkh6QbJSpKk4YhRbbvjYpP5brHPJ7PJSlSkG8b6RoEgC77rE=:b4G+9+a6WArqsmFFb4Qwgw==
+o_9xntWccGch:lyz62OUx2vbSxOFS:UamivOLKTTk1CVtWDl3Q+jWjEsFhRh7anKF39GrCk3oeL056b27HIBFaSzzsEPLJTgzVaxYSiksDXL1FVBIIabwiQYs++KNvw8pKk+LCM25mtnfr7rYWPrJeAy2ZW9qGZMkzQ1wcY//bAuesFzrXMxBkxtRXj0y70YBuokOAP/KRCATFO9UvgINMbXa1U+5g/HjQQmKEwd/e/Fjz80SW0pWejj5HjWYGEsSpHs/06PG91O+9ppXr+0LMWmZ0mI4BIQ3lbApg3A45bj/mbqyVO27VQjJQhPK0Ltv4jG6HaX8KTQzr2mb/DjQzV3BTnC8OXp9xvkvjDK7lkqI7Ur/yPSM/LGPR4ccotX2qJGICcKXhSh8uxSmSb2+jxuTDee+IeWJVfiv+mM8=:4BENmnQwgv8p3HKtDxm1MA==
+jGafQV-PC9yT:docbVmY/MKA/D+G3:GMAobMLp7NLqfDjhN0Z3KeDB2H4WvqbYyBiYGtfSki9n/kylBrBlZyfaakgjpjchagFEOoMFcV4nudY653H0EdRxb3/Qz625Db7keY8HWG/Y6mWVK1Tb0p6j/0Uekh2tS5Ubql8jSVJrm9gwN6YDzJS9Nu5tzDObxa5KgQVHbjkV5PRAns8OzAQoU5Vnp81y8tm83z7ml6jQindp1N8hSvidD2mMGA2QJ9ByPtszY87fNLvDNH5Ksj5Q9QuoBjotVpUOasU=:PnRQhk01sYs3qDXpiS+utg==
+GQwCRpQjXydP:MlkFxna7yTsuIQFQ:EbY/8mwamthPXiygWwIw5TTGdugn3UPa+rBoJjShmW5jO9KqgzIyugRUk1w6LktIUm3YTMOHFw0XZEwViIArV5ZcLyzD0xnQoG4xSi/lmJRUUuxQfR4q+pZyqkj4I5vNWduVcd1pm9n1xMKL3sq6M79W6B4ibPjdFE15n3mIr6Oqe5wXYpvTm7YGtuXKl5oXZ5jPLqX82vSwARg5qM4jXgJ7OSxLdfFnj7HzI6ah3XEGcDJxrZ+24oTiOwWc/C/2vH+xMjbfSLq4FPt+bKEE2WZx0e5SmhHBEP3xiRoHm/B8GLt58WNFWNg2O9OeBzMS:2eLJmLM5n0VYn78McQuZng==
+a0xQrBUwI1dZ:zDK0Xig7yzXaXK+k:cw1mv1n8Ft/lo5fqCgFR2/SFES4OkGQqqJ/pyHfaDeVid6TTSWMxn0B4Ouz9BDwDuq2ostN9e/lDCYsGES6a+lJ9zSrg0c/hotGMBD0jVYjHVMPFIOavizUt2TqKYyVvBMWv/dACwsmzA10guA21wWvIhxFfEjSby2Va4ot7g6m7KYH/HQnQPmEkLvaN8hHuwR0+5b46Qy4pT4RDaRDH7oxwnA0KRgS1JKCm:ip82qKahwP42+DtPjJ4n4w==
+F4KOq50MgUR8:viekeSI406IdLVb1:IImJs/6h/q1O8DgK+wx9PMffXPYRhoqL27Fv2qFz2f22zSf+ggOqqGDQaLGU5RElxM8XVRFY8AHuby7P+5oQOOkQ1tMAeinNijBSx9XbMfG86mR06CaaC1scp7FiIjy4AtFcnnC3MZVriUQKIlXJA90z/cBmHjNpm9yMBTmaZFuNYz+xkbJF8uSA7dkkeaqX3fM275Lz5RVbNJam81mDGkpVZKBGW0yVnTp7J2Nzq4oASv8oMTaaYJ3ikUgLC1GJA2dlzYKAwazGEC+ootKVdrHROngr5+etY7XAseZkfPKReXu+/wV2QUN2YRzE3tvtOlvZRYZAP2AXRA==:c1YlRfQmQeqlYczWlMC/NA==
+dndBvgK7YfTo:ol2ZmC0njcyfHGQA:YQLYWniTeV6ayL5cvVkxYytANqvFOVjmqdIFHo38v8lrlJ5aC/jgPK4ULurdGcf+p5R8opLBCbJf9iFX9CWgCmv3SLZe2ZO/U19u8ITBBcJ7N2aKv0cPENCI5fnwikm4X/UEngMx4xE1srVOvLTAko0+a4SvgaNzsJgCZYNETaevvSGJfCHpF9C7u0fmSGbGK0aYB48d+7rE6og8ot+rlBVHoqZ3aPlMJ6yPluAhbWHpU7xzQgU3G6veXmHfVU1zXiBBmF+xOLZwzlPDZkHXi+vR+wPhMdNUHa9s1b5lhM/k3Ntb8F4Z3bBrK018pmpn93rXpSnmBmha7Q==:+o/Gw+tHJ13a60NGDMQymw==
+btY47s2iFca-:U9/iO19vbReAh0ak:NpdfqzGi98K8QdgeYfsCbs6Av29gnLqcfR0S9gl6DZ3ihSp5yggTtyFsTPaZ90E6i4mtuQXfqL3Vx+7b1DOIKPRFBiehyMAGAYJuAvX+PHqMOuaT4Q/wQGE+7aS3AueiFFriu9X/199Ym1QPGLKLdqlWPVqKtsZYJnw6ldj0xus0yQdMHnAU4b77sv6WeRZ8cjKoLUxFMbp4oj9LDOTyv1A7qBGI6TR5ld8H3AqtJTluSmbrmRbPvjunefxa3f6INLqePTv++T+6Q/4LWkzKDr5lr7YCHmno9vl6VyT2es7PBhn57yP2FaXAkd0nWy/UHQxDvrspf102XnUE46T01YK3/gUyjzE9dJPfcrVjDtZoxzI0uit7JRJyI8ucioDKtpcorvmtrdaHOheCiARobUF6KLN+2xXdAhiuub8DlstutlZ2QP2/nhHFy/Y8IVr5q6cBvNw=:rvmP2hnV4bcLHTaCEWa26g==
+FlKDKmUbA8QO:2Si0xwxBKx7jmbIC:s3uAISZcihTeoev++HeqC866Ako9Q0Ofm4AQ+KlSaNFur7Ei8c/sxaRQNeiJNYgHp1c4Mu5/ATFDdeMjA8LDsXqhhu0POQ9p7h/1xkPsbmV/EdKr0TWVL9vpkp3ocqRrQYvYukkYzoWXjNJdW2Ec/p3jVjJH4XQaAgnavxRBIRUWxkkKPxU9SDEg01l7I1uqiSYfO80sD+l7qrOEH92br+5emZBNaKRNWjy+4tcLVRQNDqoEPlot3QH4i6E8oax1k0RbCEqh7Kl3NlAC46TPavwmO5kl83TR4wSzVvduGLZ5Eekiph+HOugyMQVu7tQLXuk/PW562G912DJzqdGEvhwMydHU:bpaDZmtvIbHf6WFg6/8i/A==
+k8H_TvAt8AuY:4KTDHo/JeMoLtSv4:5bfXbhnB4eilqJ5SQUZYxhiRLk9iKCosNYPSzYmqt7xXEj0DS+fv3xZof7FpzTVHRuXHINMtRJXjyhz1HgYN17uIWsBJH7EJAUab3rlYKbosTK6/xGFecwF/aQH5BSC+ycLxYhnzlr8pu2k4Bl8jD1hvuazoba1Cf5PLlWcfuAzA+yixpqajsDV6PE8Khlbray3NYDLns0MpzsuzohAMFlQ94tBKv+JXoKmOEvIKjmgnh8iEPC81jm4MIVVp8xcHHErI+sMpY5eRgfhS9iESBAFb2juKLha4Qn1Sc27a1WT463bHloYO5jWuyw0wC0Z6Tu45PD0TWWkwKQD0rNWP5LuOPfzam2U2:DTnrM7MKe5UOGdvBKceL5A==
+jEr2juiDBbq9:GyhYDN2yKvH2SGIc:cJhUEhAipP3aXevPG3PcEY8x139sVzpLfw7T2Ha6VlFIxcQxVugORYx6lchrTnXq5bieRxaB/24z1sdvY51mbtUs5ZatCJZgQMtJSKYKDAFcCGl/iZO3QNtfUI2N4Ud7i8TJZskBUmr5BSPf1iUYdBAYBYTzb4cJ9CxgBCyqi/98uo5PXCH9xCiGn5jpA5n8OmhYKQ6DJLUgZ4Nw08k98IKcc48s5j64RFfybf+Ny4+Au62dnYO1ZUDLHGJCmoLncAbLIVoyugREESRZGOZzxpdYPRaRrpOM/PyKI6UYS0Je:pvcbLAIScf9cQ31I5e1cFQ==
+nTRjslqrhJO9:71ja0vmyNLjmlwAy:xHYX2cS7VKlA7uiXL2iURw/HVB9jeted5q223szvsmbc00+qOjSCP7c2vgLSwvSPiHdbVsS7+VT5EhRB+hKsPOFBGtJ+RYNg3SaySYS94WElEKUKJ/vw68Mmd0+vkwPGpcPH90TaxBuw8KVPkAhfl0vXwX9/T0NR2bJ5K1PPzW2Vwy8OrGF+2U6otJh9YL3F0ywMFaKbE47YXrBVw9KEBX4LhKdoo5tfoeeLKKwNswvSP83dAfGBp5opw40ZkxSXC9VMDY4Ythl+cWWa4y4ioDbqeye9OeSG6EFdny4MX8kl8Q3Ji6C3NxK+DcJLWAHAxswkyeLmn7MoWtWc/L4ZknoimbUb:h316qTrv3Bc5N3So4NURMg==
+RjjohFTLi8cy:I0lNULwhEs179VpR:ef2dj2i4Gr+0n6UppLwWcbyDSOcFDkUXRCp7/zzXY+z1yw7sEpqdwb/0kA4O5D+t7VzP2QzFBLeZduLjzUL75VEyg4Vvn2GyJ77mEPII8XqAGnclZuiATD1M7fn+fnhUKeKvcX/X3XXAD38//fOTkD4ewBb9RkwTHHW0fbx5P6HHKrlAzepll+LHpN5trB2xgn2AvQ9I3rR8LgiQlAzdVYdZ1M55KghXoqwVKjn59lT8o6PM5Up5ugtF66sC5CyuKu8APHQhv8qL4pzCVOVCnfZB2U2XsvTvvt4=:UPMohKKiwBlrjmZi7z6RdA==
+feHkT11Dt3Np:eg48lovMVMmeOumw:05+uuuX5Uz1LkLIHVNfX845Nzz7t5NBZLSHV+rWmQb+vZ4XrkcabjV5pulqRbrWG4W7SdgBMrEUy89/CbvOpqSIWWRw4qonMVnPXpq2X2ODr56x7vaX6+j1aPLY87k69yRWf5KKott7pOnVnRrV7LFoLPMKcklgdK89UQX5IkSSalKreBjUqcz87O8aXFg+qLaebnMJ5wpnJJyn3OOOxpj4CLkjcsbAtvA6jYPbgUzUE59HFYV89mVKzENowg1By/i2YPQHB316RYuCE9g==:hO5dAFfUApOu5gxcXolA3A==
+cos-7OfbkqEq:2aYhNa251z+azY8V:6CMZq3vtXDjJGrRlczKPp9UbodVNatGKm252NMvHlEtZhEH5GNaKl2V12qt5foWjsCkn4nnmDiLkxoUrqcOd/0a6xSW3T6obOZE47n2aegbB8Hu1imP5FH/lMNEbDXTGAKYVlHgapuHGUGx+3jG7bnEtYWSqAhUb2JZea8LV1jCJg6L6CTAiaSEoAMIY6KHEGVYuIqlWqudgGSHRJ1YCtuArhP+TxIxcf9yUKKdPWr6JebxXUD3+CIeNhwLs3b2IET5Q0s4j7jK/wleaWmr2KCuus7xVWtTN6Nv1lasyFYQ4RfbHpL+9oShtzSVQEBVbCKns:+qNdJroAzF2OSZEp8bEA3w==
+gbr1OxNOJBId:lkziZUKiHwE55fyl:VVDDhLnm5LpAnJYH13QU/D/cfgNlc658WfVQtnzQdbypPgCKECzaPG+ZSTEgiltSHL3/0olbOhkO7RsOsQ4uvZzIL1L0zc42HQSizZm7ag+vOagbJblEGo2XGpfkDL6ctm5V6BjJZNIQc1VdKA1fx+d86HyuOGOXdm5bknSlYOZ+71MYW2eeeLihVXgXue/YnQl0mpBrwbGkwAjewwA0/JUEGjghPI0zvl3SEWHQBjkUEvCJZ/cZqx4Jdra2yqJl8qz1rex5kgaYQQlYt+PlxWSEVdnycQfFO1VUyiOQAqmSZFLQNViv/23UUx5Nvn6mEjKAssRB43lffuOKB30=:AjLqFsDnbc0TS+bRP8R2ZA==
+cBryBD3XFTcI:8Q7VPKVxGxdVnSUe:QRlSZ1l8Gof8zo7rW2+UwZ+MBYa56398Q1KZpImJA1YPTLWKrIbFdLYdDsHMpO8hzxgMGyUXAeSuREVPmMFa3FTpXej9nQuBJM3mHzyuIohWzJ44c9C+DYY7lvEmrWiGeFr543cEEwUKXYAbJUUOhOdm1069RW531q+1APOKDQrU1sUyG1rMu3iCPYLoqCZ+fB3n3vEZKKfD6qogwTezhMvWfjupLvNeN4/8POWLeOlLBWofC/ZsmAi61bb/WS8lYFA+MFNYWOE/ZaWVsQoX5g==:zuFa3mt0AIcW1+PSm9z5mA==
+4pCf9wfzbFDJ:cywDWx0xH2X3kpO5:sXxP3h64OcDzj3Mi/Ev9a8Tr938QiPnZ7j6DEfrEGfw2ngZievipyPqgn9gPTuzeoBGpB0ZcpaZSX+etvIt0/XYey1hnpSvl3KhX5EM+dpXAmyfyjNPjd3sJltCZiSO3n8CeOd7D9kJmvswpjd/p21cV6LyY2RD3SYgfYOBdskTxwIIZPApFkNbewf27jQqtPKoMY5UL6fCZ/BitqSNFYiVB4HCAnXN9E3vcPJDJ4mUJN31ZeKjjeMPoic16RRnhmDySXNRy3w==:yF05jpa9g0AGvuVJ/2okWQ==
+buLFQ25V8CQ9:92lBdmdRCWk+fSpo:kAncMTea39mZUho1Q77ULg0oGLgMq5IhDKqZMKmp2DAytvbUb8ZbIdEKk/jFmxaUirDRVayM199YEV2DGv2FYc8TCBjyZjPhtDd7vnNwAta6sAsyiiB0NKRQQg77v6e2diKoZwDK3om+ba+4gc85nuyEmjcQUN0FGzgEr4qC6rxUnY/ufg3h1u8pRIwGeCPuf8TBACFhwhzuBiF+OQfUnKZ0e/6T7+6cJRNTFoZguT/LxuDkUhx86TE2Ojd0S+cwHb5IYXmUjUXwDVbI9wOeeMDfMHtz6pbmak/7JZCTofargZcQwxyz/35REhekuuPIZnMDxx/qpx4H9BeKScYH:OSv9YmPMXBYk1qAg7WhGxg==
+QzWhwMlB7rmg:5DxUUnp30qkZ3b5m:eGlxacg79fiv/xpyXFqi4If5D1pbQJbHCTcVloCgdRROZGH3XhD1y00Z+6aVjqukNQVJBiAGtwZoqyEdDK+JkUbXJeMqAQI7brIGosuuTwce0+y4qcvF8DrLH0F09+AYV0WopNOKl9eRAo4oLlVBmBWvW0hfS/QJaniLRBSZSVB2fl8aehzRmQc9mBjKIcDNb9Z2n0waqWoo77IdgS8Xexw=:0O13b7gqZP+0kXhu9D4z0A==
+zv5hJHA4ohkA:JKplA8JgeN7kLxby:htwXR80aUStdK8kuHGdr8JTHys6sfG2ybIdn2EHG54LRhjZ4r1xJ5PAnF1tv/ZZVgCZtldn4Mg0z8bDx2gT5XmKw+CgOsf7O8BA853EokRTooxqBRD5WyKvw39QWpP08ByY0dahLn7NOOHsprbHzWhXElaXAFWZd75rnJaM03n5nO2BIytJ9Pm+RcKnSBzpMC2y/DNJi0Pef+IFQxfGDMekPj7x/RvMGTXnHb+ZfjnkMu7iGTBN5+zIXmYyIxn28Bh4xdhw3rQEBUzdM64sp2bkhH5WZPOFL/x+F9LRP3Bw3zthJXJQv8BirCh82SbJSNUlVL/3BDbLdS/Cv2rHTYSpjagwyF8B7kuNV0TqMFsBy:uqXsUWcxUQk0VPVLD1Fsyw==
+8LUBQfkOMY8f:EgFb6zz8GwiCZLhv:KkNBOuQlg0h1Id5KSI4/0dWTmZgs5BkWGhHAdf0mygOyry8hTG/r8TvK8xSMn9vOMGAtI+vnJ/VO8+JNTYryPtYbPG81ikwxbko+rCAE9G/+rFQn+XTfXNxdGVnwGmFuxUgSIOkMnxVf9BNhH/J88mVfNpMIz8lVInNkgcrPjYHWq/OyAoKXKKYDRP506vF+WshthGRECI5SVibXW8t37YCoYJkjNU23GstxdKWky11UCrVBrkXURbDyuUNbmazuH6J2LzlJ6LJFxYM7tpzpVTen8A2SFWFpQFJrq2OGNBlXqL6Khc3rjQ4TSCUltA4NmlOX77X4R1R0SFB5dWpgmHmD73dqeh86kN1Jos9B57tc7wOiUjJ6l75RKnAovo/PJSmCfuQc93jtIksV1w==:20CwZOokckzJSBP8gyLPPg==
+tvw8AYL9N70F:vuMBc10BR3RwlV17:JjnEDpKHsS8RMEShzl+UjTy8kiZlS6+Jkj28jb/rxeOZ3YfL2O1P7MyjV36HlBlbTBeKzwGeh1/pWdYZ0N4g3KTbuQ24SYQUc2kzmOfiWyZlfc37xYRiqv5YhswPhJQBXkm0zeQiA3zoZPPbuvr0l8HaGyeCto/LzbuOg0SBjzjeGlemxAEIY5H8CXihkqNkCSBmj8U0KmqLYQztmtZb9wBrg9L7lMr/leSXXxuBC+jj2QKYGcXMLc5xG1NiaLfe1Af0gt07nKY47u6n2uKiywdD5d8cccHAXKJoenQCNWU9xYY5jDNXJ0mDtI4SlRZ0NifwQQ==:vPd2k7p3J7gNuTq+7Xe2+g==
+fT8CnUjpRCy7:he0oc01Lgq+ZwGul:5GkXi5Zt0Al1OoxZnucz81S5L53MU25qjNjZdwEDhU+G0Zkobuk97V6CJpWzXyir2o7xLzGgT5UWNSm+Zg8Z+HXbciyauGKmT2xqGs8IAJNsMrmthGoVzGXwtfxn7U7+Z4mz8F/rf7p50lalkD9dK+aeVvabQgZQ7+mz9az2GpTVETEMlKVQ1UFr2UNhqmjDuBzwxW6j8LhEWonIYQpnah2Gqa59YCsf2Or8qC4plbWyYwJ1QGdtm1MGriWto1ZWBGYLNtXgb2u3J5upT+uO/EmEgXMDyu62gNNl8Cz5Didx9pR3yz/y9irfdjOmKOvg8DUqPc0K:6+LE/Sw3tNqAGdiFr9N7mQ==
+jTMeJ2N2nSfk:njDEeJFAKKkMFmGE:Uodsgq60WvFxMAEjgXsOBm3MXTeKM2yvLfr5fhbrmE4hkrjNCzUiNQzUvJhbzLXe8QTQ4+fJeFPjFVDUqXNI61gACuLj1XAnyRh9TxLMPGkaaEkxPiTTO6k/xVk6arkn4e6eFOjFkNxKAku++TOO0+j4cwtv6S84ZfA4pp8+gKmCZWREidEvpNuyA+1h0bEM/1uKxAJwAxFXXUjIsMxGmpg22lHoPxPBqNkVTrm3BgcE3pz3Iq3dI+uvL4Ixyw/xsmg=:yZo0pb1twnrhwmLkRQufnQ==
+QJtwNP2hQ3sL:5nG+t1j5AN55qJ+O:dt51KdBLhpT8eXSDSIh5lrzByWAfPTmNqNmok9EQjvTLwK+yYMRb9uxa0jYBKGHDD2QOaWh9+Wm1Vj2imVVCa3LznaHbRIOHVopqFHymICqim9MfsimnyyvHLyIiuJNsyrLpLcHIfUhq2q8xgn5gxkRpvfldNHL4c3reMXv5L7IpkkTM0RB6tg1gCX9Pk7KtnCFiZpCbiZWxDQM/KEb2eCr4FkNCZP8cqvsgRKqxdTEac4XuhY8NG97fXIPsDIYoP+/oLX2F/MDshchdNvCDdLGfs8JpdWmiFUho0njWVk4pHrRtpqk=:hKaWYZe9ORhLEK1Pct8KJw==
+wUN1pv8LrGYT:URD2zvJMW7+dWTcC:IKtRhvMogx+ZuIwm2QaOYffwL+/kZMr13/a8KmieK0uccR6++ha1MkHXzB5Zu1BfETj1y4uwhvQujZ0k91xgweOwR+6bp+p1hYZ59C9YsXpC1NmI5/twdRwY9LaPXLdz8AW1RXRkUzlSXs6MIu/vEm4m7i678DA30qCSgMQtX5MAwcdmVYoNlJwZ+PDY3XvyKSbYveVtnfWsjcy59D7XS2rbYdZ4k6JceAfP2CzhM359J2T+qZEQ/At+bH8BX0Ojkk3vZiVmRiqOXBONXCq/Vw48aOBlVefggqP6zDrJ+yvP2e/q/4lNpqCOSTNYjzubXsODoNpNcKgEowxGFA==:DZ8qRzm359joSmYo0Ngvng==
+x6fsTDdD4Q7t:EzXGplkLuhq1DKDP:KbIH3MrTH3s5n9jDLsfsI3/IfROh+xtDv+GyQy40AOGJ75Rglv3Z0Lg2KsAkg1/Edk/orMY1GwfG0ByY3TGMgYL55E5mVaNrTmD5oUVR5lDs3WttJWJVjZyHZWTEb6TfxseQBZDJdmZ5XAsKaD39jMosGA8zuqtOXjYb9CwBJ3L8YfG+NW9Zb+/MaAFzdB7bH4VvB9c+irHRMJr10sFEVuISFlldD6K9KzIBwPlBLY2EVvs8/lqovOfK1i5EQg354xT7ixCYl9WiZ1B3nAye0+63:+uAdj4fnMezKVhE2UJZahA==
+WEQxnBZG0g2N:g9F/k7+yiEj9csOf:9Ka+JLONy1Yv5boBI9BTrGCMOzXapPxLP4nfq/tEaXLnFPbNQghlh8dKTOPVEp+WHVzZhUQXB0TAhAi249cg8mh5W/8Q1HnzeXlO2PqoFLSVWTpXHimATGfuv2UuI1Ojfbpgw3/i9mjK3ABxs3czDBA+j7L+yndEAuEuKhF+Ig55B8/ZX37cpRUg5GYB3fD+w3+YsjOLou5yewhV3UM+hVLAnZ2nDqO6tMjxyOR9+4TbMcVU7CMuq6xl6lNrwdgUdelIJGPQwjnj/oD29ZtMNGJi+YQVwMU6uxL7fVwpn9TFgVJ6viOzmIwJ1twWINsoBi9o67vnubzdAfyP0C0=:Rlry1qWGUVz5TpumYGdk7A==
+holk6CxpTuKV:J+Upymz10OvljlVP:yCAabNgekncYhfJzkufqlgvHZKvKYYZ2HkJ/uWixRjl5TUW/slE5rp63h44/gk7FsnSUcv7D9k/fimFf8JagpZuJPk9Nms8JCKQypwky+t4T13IDCbph68GUjyrP1MCjHgiWULaZTRK5nV7B9yjCFvQm/bZauLV2/pR14gU2vlC6vn4qEpMEXz7X7gS1gwgc9KhnfNi7kX7qlUEcu6dJAROGjKNKs2DYSvsawHXav0BYNwl/wx5t465SC7w8/BuKf9AYsExqvUqyoZU=:3ESXKZYzvRoG/Qrr2MaFKQ==
+Re5R-ZB8Pj2F:EDKPFWPKObt9gMHL:5kbVNDsK9b8Uo1/YaoZC+0qQd8l0OoSNMQJWlGODYNzSMJ1VCrQrV4T8LkdZyG2vatYOFao6yXoq1U1xEXJEu0bXwogiijLWynmsaYw5LKysLnSwQzFiAK5m/uxWhMQNTc23vUNVWgZDg//tj5Bjo8qZqdZ9BZSf/y25BOK/AVks0uyGg7uu5VheJBYTgMINr2V4ayLm4YS8BODGrKMK+aEmbpjr7RCAU+0QG/OgIEBB0io8fbMWYSNFk5KdvxQyaqtpRnialM1JMywEEDc=:OBxiTF3K3wj3ku9WsuRkwQ==
+oEpMsOEaSoo9:JCT1KD+fABLTKXFz:taLmKA/tXeaIJH+Rssm2V0aQaOVLG2zxdt5UJkYSjg/QCxLZpRUpOxY3qlYUCsLQEr+Yae/wZ2U3i3m4LmIEZ4ZkGxuteOuPQFX4K2aSEYFlSaXdEDhgFcXVMBAhQi3uUXPbVNCTb66cy8XCSUTnBTXcPWyHq/yIb+Dtr6ki8HFfsoJVPYacAEBTdADKTxkXVoNOsqBuRJalwHUlZ4c1rBGETz4snRYFqF51ehFHUC0D2TevO6tq4sflem46J+m0DPQGOhilEhoSJEect7vhvz4LbhM1bgyXi14UyYZy1BYMx1vzqyrKZ1GOvfhG5laXberV:+urILz173EjIaXMv2JRksg==
+lKbb2hjZrX2Y:HjYYlrs0XgIEMUpR:M5AiIqgBTPhYb7LtdOIp7fB9e7tpg6O+HGyNeridOUNtMyNeuert22VMXMboWfZh5WyCmpYZt81RrxXYhvXdWNIZVJ4XNJAyax9YES9H+LGv6BXBQ7bvVYNOgfGftykOtOPyvke+FD7qwwGjzxryaW4cF6S8KOTv+vTDOYWyv+BS7U5lDJ76LdYnwMTEjRNM4FIh3Cu43XV0pzNWHn2mQIHCq60jWFKvMWyoqcqQsIaNbozYZNsu0ffBYon6s9XRrzYDrvOGl+3k+r+FAbFy71AMdMt5ZGIwcqQ0Th4AHAfIWh2COxgfeFysneZa5mYAMj2dqroOPdDDeDm89VQ=:cAHAqfOK2GjrIfyfibE5zQ==
+rvBZgmiaCK4q:rx8F2IbvaCK0qmfr:o9V4R9+OYX5qMOApAQJCPAV/ZC4kkLW5b2VxUlK6zSeVxcS8iL+24yHTWTItEKBu8BSoqvJY502sg7+cT4LHegv08srezSR0KJJksLP/z8IMPZSJuRKSZ2avTCFtLlrqEBbEkl8w5Txn8l0qIe/fCluV+7ANJquynpUnH+vtPh9L57AT3kjGpZ8OAU3zsfI30hA6gg2mBDksqVsY/ZuXse9bKqTNaiW1OjvzT4TMM9IaTR93on8FNuQIfTkaUrOL/Bq8++6n+TkmskAd8tFx217phQX5kA4jW/bdfp3pCDKXlUpnQzaxvRrrSoCELIcbkGwjRLyBeKjFPVONl4NXKVyn5y5s:og/QVeoAscYGoR2lSQLt8g==
+dbnBYQHeJNH_:Gw8QzSs3ytPMMfae:3rV/Ia5XcAB7Iso4Svv4EgaXdHHfx0nrS2LiB6k7f8XGy7wOXvwVVj39XCervQiuxFd0Bd/O4OYrSWtSkFTLSGHB/gmUjrQsf8wz42Tbyyuh1mAmRI4wOQlRsgNGuKIb0gaW59a13hcLPsuxOicsC8qd9EOspXN0Uxrw5zRjqto7uXsnBIwHQpRc3K3KWourlVSGtfSMWFCAZTMd+I/efDjPVo8n/9hR96d66UL4ooXmhdHQ18FwsQZiRDcCGlgJWLp3C5FizYHdED/Ys7Szz196wg==:xB7t+aqoVa6LMuj9SouwxA==
+Pa47Yk8OY4IB:verMOGqNDcw7gNhU:LkMRDa5R/ZNBvzLB/4m1LyEtBUo4OXJdFuurkJExBpJwUQ2pzjxtcA/9mG0x6VwEitq+hpNn2Ln3dFKUBw1hx5e2t/C3etpe//8BMlLmD1vbgM29W10+cNWQCWrDeO7eRZzYg8StD+duCWA4hSWl3uQIIfXI0jZdcesc/U9p1g+yX2SxYzxoE0eLnCgUX38NhTk+b99/6DCHe2OgHCuMyd9xWhxapOUguZVt2d9t/NsD3To91lngeL5XEapjeyhuyit/EC4prI5yjJlaU9XUWcBnHtiPnHRF6I2ssKutnPVW733USYOzU6/4Pie2rOUPksOPW0FMoXY=:bCJmA9thBiBgGtiegHHuZA==
+qtk1tWnG9r62:H7J8upnQ95AMPElI:/po2X2rDFQ0TtQuU25gOPbST+25Jcs86yKeEEWuKsS0Nt7v+GTU0FGjHJqRUFvG24hrX4ZpPvkeFF0CJqUVr4h8O9imXaDkFpK3cYqWgIVLALpqXvnfFYS+5eIBPixlavlwxFrpCF3Bf6hgTaUz5LvPyphiIxUNr6xcTQKQT9uJnBdn+bcl6kUx6prGZFVCNSCgFyZeqMXLiIhdYFYEXtpb9yRXgKSP7EBLUZsdi09bZ9pf1Tr6Y7wXyVhsuZ2Wh62YtZye2Sr5vxnWBxSQP5gySxPoMvkSzjYA50tSRHjxW2QvRDt0V1cdpN3v5j0vCGt8BLpUoGER/:59Q/PR6Kx0oFu2/TYGXC4g==
+rpcL88_GuZy-:rV5rlzPWnfq9Jkol:Qm2ZBqHdA6GqO+Rbz/AuGpVrD3IMV2IRTujCMqgnqrFzVXFOCjVLOcbq4b55Gy8qI/T6vu5LtrdfgSFFxja9ieBYFQTuATDnOint626zAZ399ZiaWihvbIfWpyazza9pEiAB8t31GiwqqX79bwIi2QsoQ+7LhXCz472quPZbddOEp+GHQrQMTaMrLe8vffcRyFaez4gQc+w53TxfUxeuuXliuv2qSgZBJObHKqS2tuaGVaoxYU+x78VKjw779kxK3NnpUwPLEyLDoBGydvutVcM+M+K10JopUmL034whr89Q/Fp6imWzfUR9j8mtlJY7S3z7aUYDibdBDxOcAgg=:q4RDOEYQV8DvMXpnog/zkA==
+fcB8Flkrj_rQ:eS7FsMt4w8tjbtf5:/8dtgpOmnU1YCNGHml0GMfwjXXiK5dJE1dOge4GGTN+5e6aDgOu8AnnvoEBs4mNH+RDjKmarUjVRSQKtAOzMpRvMkYMA4HIoKhHshBX+4C4NrfCvYbZKlO2YBdomrRX9KwGai6RMruTJ0cvrdDIOI3W3UxAWaLmkfFZhjA5a56CerhMZqwRdvzExgGqpH/iy0Kf0gAmH3zflgtdhTzXrltASU+EQzYWyo5zCN0v5qjDp5ICTQKlVqJTTuTzPUEU/0z3HPG0xobhObgsmUOK2VurCrf8pS+Cp5p1YG0/pk1iJ4Q7iXSKyv0wNO/01+V4kAHQP7opfjsYh0R9AN8fbfUBlDr2AQLxL9GbftkzC0bvTk/mvWSQbSZA=:ceDirDcb+/0i/bhWGcbL+Q==
+PTg3IIo6uvCm:Lzi+m18vDjwyfMoI:+8CTmfMxjZc2tL6tyM8DwIbQ5+i4YvxYahscheofSo/EM9GHcfBCsfWE+SvxWA8iGPZwswYHE5SevP0HF11Aan/3YttdNmgp++ODhrMJkuV9UqdM5GZ5XWyW/ZMhAUDmFgHjMTaTVctk1TufoOqHuZOSrz7XiWTYl4LAAMEAQ8jV/HlguF4qbx1YWgElkDbEf4TzFm6fpX1v2ADo1SIgfaN6G6VwsXO6l5mi0DqOuvjqBbz7Der3KEBmxzWyR8+QhmPdoIcNDQ==:IAVMQBHH5vcwCyWEuQVxcQ==
+pQN5JF49EJXG:BX/9NFMuhwyBUmjH:diCte14AUCoZVQJa0rmbbFfZHWjAli+Ne3IB/V7BD1lLIs6X3lnbOGRbVd0M1b39lGLcV3gPeXd6FwA0XWCiUYQU8TxKVZbDDj6l57+8FPzwPIIv2d75jTk//DrKH8kn0oWB05skKru9S6K5AiapLOCxwnPlAfD+/LK6ADDFdJGRRj8lo9EttaHRSvx1Mw8aGigeUVNTgO5zOW89Iay+GhjMR7AO+oZpxtJ5vHew74Ug7AKf5SuwDgURLw==:Kh4IPF5d6aUTQ/7As1RNoA==
+KNxFLHmEYXBh:d38mOK3Nq6w/kYn2:BbVoQyM7kMIE/HQ/4SxHT09RyPKjZZJbmnDtMN71WDFnRCxh0SvmLnOw26Ut8VSKNk3tkgwpvkkC6Kqr7QVNGveKLdlh23GoKXHk0pTOC5S/4rpYACupstwaVL3Rk3yL3drWu8ZPtKcPJbCtSShxXtZuy/4ka8WIY1VQ2D4NXTf61zX6ok6WXWGuklC2PCs+oeisQdUUIxB2BauV:VTkG3lD64NIeEE0hYwzy5w==
+SgkAbncBGOpv:vwbwx2Oj0vECkHkE:cAmSw8HpLzooqXEYa5hVmoRzbGMQTx3mIRWCPzlOvkm+9s9HYnRvL+U1m2bG7tk5zRQ0fBrObSQEKfO2OvPDyn80CMtjHIo/G/ARh4GVm9bUKnThVJ3iNEOHg749UrAVHZxRYU/IKNfi6VNmmxPGYwuO47v855XXuXIuE70JeFhR0/AVlX3E9i033ZuijYV6RnCUxofDEek4tt4Vx6BArWsS2lTncxbYudzTbwbYvq0SWAwhEsXL3zmqqFqPHMunQJh5Pqh6FhfwXUC/ssJGRPzbA6jC/ul987ivs1qFJ9UGS5OhL7BjkTnk9rpA5QLKc4b2gw==:dE6n7fjTJUB/iIEghmNrug==
+Fq37T5l2Dxdb:cYICBFNMug2lUtiN:rxf38qS70fxQ6OQAlUSIOJ8yLPpzsf3Gt2/p8BPJP0+C/JLUkhaRJf6+xVYwdXxdpSaveMSBLGczR/N7sguZf5Vrw/Crz3ij9mZabULkNaWwWxHQz8TO2spBGekyNYHx8gcxFDsYF7wxZ7eSboRvckmo6HN4lbKdo8WundA/WH029UIsKHcll5Exhz9sGRm64NS2+ZeR78ntD7j/4HNVpC7r+vr6bsD3Y3jzQMPzJoPWwafWDd08ebMNBJQQ86Exkl6nQJ2xGKvnoctC:LtkeO8P2MNZTeJwNZM7Rtw==
+sMlLfbF4c5Of:CI1kZK/uvjQ7U2m/:/uKgcHQhum+CFtTkcr9yT5aK+raObuaonYcE/bvNd56sYyFh6jfuK6MBea8qArec/VJYjuIW7WG6ZCxDMNIuq+b0yTaElgOg8NPwlusk3+iGtk6W+C0K+nkZQYO8KcdiJIgbP2CuHEWm4hUACGqg8mJ0QNkhG2Wh62gq6YXKVOA+BOrfj1v46FfVhFVWeLwVBsyr1D7UjZbTzbGO82/X0Izks63NHGU53r07RcrTsQqRX9xBRLwvAz7HMfLHmQKatHVdZ7m6E1ksg2Ji:E2UEd/JhL1NnHHXYAtrNcA==
+C3ftKSJ2bHD4:WfwZ6BoVCJkv6DKo:TN2mYOcX+MdSL8uoRaIOqSyt0k20uPN8BBHr7toWPmshETBWnHIvbMEaM5ll67KlPMdN+xBawork7El0C98lMsk/NBswdefxtUJK/22jVYGZt4+6vnIeR5E5ZVsNr/h1BJXzaYbahQXu7TAtPgg7xITu8ccuU6y3vn0iwifMLeq3lITdBbXS7nCOkmErbPr4M2adKastA+lNH1M0LulSU79t6346MNgTFpRaztwGQyeasoy5fgGeCyutlGA6uy1l5F0AzP/E3vXUUeKsEc8h7E8yQIUcbQzkYRoDk2mgSoPaFj5VZg==:4fSd5uK/KwhXouErf6JZ5w==
+oxk-1S8zuP9Z:RxINqpPlf/o+9qNN:nJ1WffKxu/3XW/0YXaRG5h7mRZYXclx+1ZiiU6fyo4+MXunwAFDXvM+zx7xEeJvE6yQETaJ/SXXINVR5sCpmW9Fokc0+Ji+Hom/eQkps/TBGWBcan4xIVyM8TwWvk4mtFXr2uABZ+xVRgoYu2Fu+VAwuof8UUsI0jExSXja9Yz/ins+w+ZtApFJkecNPnhh6P/JjHp4BxEpYDXyi7saEB+btLcpqo0gvfaw59ULJPgQ8KlsBsE7EuZ1g0IOrVO7RhFK9FFMNEw/ID59lyDejKXfDZeB/XeOKNVpmyB0xJKjTUCplHUtqk1LB+OmjV8ZIyQ02Gw20oEOgyaLqWiZ1zeRNxcbDPy5GYQ==:NJxW2/JvybgYAQ2Inien/g==
+zlUaFxjjSKpu:wXtNaLRzDX581aBX:9ghKvzjZwgHVaGt3QMWmpjYo9eHhmsegeTmDfyGFJKQIIFOt/ww+FudmbjriWl3FtSRDGu+Q7rJul3Ca8MAqUOp8zYj4Wivaf9bDsJfsawjjVgNymRInwt6QICkbzZxGQTgGX3iOsVwltqIsV6TbrwBFmyjKA/H1GtGGjrNmjpA57HpY1CK2Vf/S69n1AAIwqh8z19LCiW0BmYqz/ehd+d2NLXaJhZja07HUcSqMKtI48PyFf/VVdjWanAzjR6Yj4q4sTeOPywO2PnNq3a/7lMK7:AHzgIuYNO5sgxmCTufx3jA==
+rwT018vLCAoe:v7Nl02BoILAzekyn:o6IKgiXvBlx890Dkxb/RRRHTPcmmojWdpKsEOb69uBh9LL33j1+egHMRU9FlOdDs45zpnzE00IBw2vU4FTx4BGB6ahfUzbWV2X8Qmj9C3GVxHx9wdmbfEnBMW5Q8t6Ilam7uMFSoYnmlcSufVUblX9nN0TjR4K4j2YJRmmQ62j15lv5rzYJHW28c52ZFYs9r4HIJmkolhJ9LgFdLehqVXYK5DQ8aGVdL4mEE0BrKRrWv5QdeStd3RazBFP1sSl5LUftVapx/pIZVB+zJPC0kIvo5Fk3a9MXS+BcjyVcXPBADjSpuLSlK2dlrgTYUlpHpTTkHt8QPo/kxyOzAlK4Wuuhku8Hita+Y8diF:uISxj+mqOxDJ2qCK/iXqsQ==
+Xh6gXAoyLF-R:E3rF0T1ax6+2FwJJ:t+pqvnAwSPy6aKelXoXzuVCa15bQxhTjhmXUjIK3CLwchf937ZsHB/vq7vHGBCG/1fzVnLPkkxH24oMJM3IB4DO+4h3CKYq+5gDUgCxWozTaHRYMAn9QVQRb1KddywpoW9L+0iURLI3mGfamMSfOoRo/utcetVUCPcygp/KyGjspHTuNa9r1N+aNxXOm9a7NutTcoNX+f5GG4bT7p2Y6L3u14jAWem57le1elrdubYwctcVqD0vkV8Y88EShUP5oGan5T0g1SQnbL4a9LlWl1RBwlbTisYhlN/RsvRBScj85Uqfoy3AEAMACM/GUiMD/U3YXZMyDbHbenfNuNG4=:16KPHO5b6DqPiuuy6lidHA==`;
+</script>
+<script>
+/* ============ CGE v3 — dados cifrados ============ */
+const SALT_CGE='cge-emitta-v1-2026', ITER_CGE=120000;
+const fs=window.fs||window.fs;
+async function derivarChave(doc){
+  const enc=new TextEncoder();
+  const base=await crypto.subtle.importKey('raw',enc.encode(doc),'PBKDF2',false,['deriveBits']);
+  const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(SALT_CGE),iterations:ITER_CGE,hash:'SHA-256'},base,256);
+  return new Uint8Array(bits);
+}
+function b64d(s){const b=atob(s.replace(/-/g,'+').replace(/_/g,'/'));const u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
+function b64e(u){let s='';for(const x of u)s+=String.fromCharCode(x);return btoa(s);}
+
+/* índice -> registro, montado a partir do blob */
+const INDICE_CGE={};
+(function(){
+  for(const linha of DADOS_CGE.trim().split('\n')){
+    const p=linha.split(':'); if(p.length!==4) continue;
+    INDICE_CGE[p[0]]={iv:p[1],ct:p[2],tag:p[3]};
+  }
+})();
+
+async function abreRegistro(doc){
+  const docLimpo=doc.replace(/\D/g,'');
+  if(docLimpo.length<11) return null;
+  const chave=await derivarChave(docLimpo);
+  const idx=b64e(chave.subarray(0,9)).replace(/\+/g,'-').replace(/\//g,'_');
+  const reg=INDICE_CGE[idx];
+  if(!reg) return null;
+  try{
+    const k=await crypto.subtle.importKey('raw',chave,{name:'AES-GCM'},false,['decrypt']);
+    const plano=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(reg.iv),tagLength:128},k,
+      Uint8Array.from([...b64d(reg.ct),...b64d(reg.tag)]));
+    const arr=JSON.parse(new TextDecoder().decode(plano));
+    return arr;
+  }catch(e){ return null; }
+}
+
+/* ============ consulta pública ============ */
+function fmtDoc(v){v=v.replace(/\D/g,'');return v.length>11?v.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{0,2})/,'$1.$2.$3/$4-$5').replace(/-$/,''):v.replace(/^(\d{3})(\d{3})(\d{3})(\d{0,2})/,'$1.$2.$3-$4').replace(/-$/,'');}
+function fmtTel(v){v=v.replace(/\D/g,'');if(v.length>10)return v.replace(/^(\d{2})(\d{5})(\d{4})/,'($1) $2-$3');return v.replace(/^(\d{2})(\d{4})(\d{0,4})/,'($1) $2-$3').replace(/[-)]$/,'');}
+
+async function buscarCertificado(){
+  const inp=document.getElementById('certDoc');
+  const res=document.getElementById('certResultado');
+  const doc=inp.value.replace(/\D/g,'');
+  if(doc.length<11){res.innerHTML='<span style="color:#FF8A8A">Digite o CPF (11 números) ou o CNPJ (14 números).</span>';return;}
+  res.innerHTML='<span>Consultando…</span>';
+  const r=await abreRegistro(doc);
+  if(!r){
+    res.innerHTML='<span>Não localizei esse documento na nossa base.</span><br>'+
+      '<span style="font-size:12.5px">Se você emitiu com outro CPF/CNPJ, tente esse número. '+
+      'Se ainda assim não aparecer, fale com a gente que verificamos manualmente.</span>';
+    return;
+  }
+  const [nome,tipo,email,tel,cep,end,bairro,cidade,uf,rep,repd,certs]=r;
+  if(!certs||!certs.length){
+    res.innerHTML='<span>Encontramos seu cadastro, mas <b style="color:var(--texto)">nenhum certificado ativo</b> no seu nome.</span><br>'+
+      '<span style="font-size:12.5px">Aproveite a condição de cliente: o certificado sai com desconto.</span>';
+    return;
+  }
+  const hoje=new Date();
+  let html='<span style="color:var(--texto);font-weight:600">'+nome+'</span>';
+  for(const [num,prod,emit,val] of certs){
+    let st='Ativo', cls='cc-ativo', linha='';
+    if(val){
+      const d=new Date(val+'T12:00:00');
+      const dias=Math.round((d-hoje)/86400000);
+      if(dias<0){st='Vencido';cls='cc-fim';linha='venceu em '+val;}
+      else if(dias<=45){st='Vence em '+dias+' dias';cls='cc-venc';linha='até '+val;}
+      else{linha='válido até '+val;}
+    }else{linha='em processamento';st='Em emissão';cls='cc-venc';}
+    html+='<div class="cert-card"><div><div class="cc-nome">'+prod+'</div>'+
+      '<div class="cc-info">Pedido '+num+' · emitido em '+(emit||'—')+' · '+linha+'</div></div>'+
+      '<span class="cc-status '+cls+'">'+st+'</span></div>';
+  }
+  const venc=certs.some(c=>c[3]&&new Date(c[3]+'T12:00:00')<hoje) || certs.some(c=>c[3]&&Math.round((new Date(c[3]+'T12:00:00')-hoje)/86400000)<=45);
+  if(venc){
+    html+='<div style="margin-top:16px"><a href="#compra" onclick="preparaCompra(\'PJ\')" class="btn btn-ouro btn-sm">Renovar meu certificado</a></div>';
+  }
+  res.innerHTML=html;
+}
+
+/* ============ compra com preenchimento automático ============ */
+function atualizaMascara(){
+  const t=document.getElementById('cTipo').value;
+  const doc=document.getElementById('cDoc');
+  doc.placeholder = t==='PJ' ? '00.000.000/0000-00' : '000.000.000-00';
+  doc.maxLength = t==='PJ' ? 18 : 14;
+  document.getElementById('campoRep').style.display = t==='PJ' ? 'flex':'none';
+  document.getElementById('campoRepDoc').style.display = t==='PJ' ? 'flex':'none';
+}
+function preparaCompra(tipo){
+  document.getElementById('cTipo').value=tipo||'PJ';
+  atualizaMascara();
+  setTimeout(()=>{document.getElementById('cDoc').focus();},400);
+}
+async function buscaCliente(valor){
+  const doc=valor.replace(/\D/g,'');
+  document.getElementById('cDoc').value=fmtDoc(doc);
+  if(doc.length<11) return;
+  const aviso=document.getElementById('avisoPreenchido');
+  const r=await abreRegistro(doc);
+  if(!r){aviso.style.display='none';return;}
+  const [nome,tipo,email,tel,cep,end,bairro,cidade,uf,rep,repd]=r;
+  const set=(id,v)=>{const el=document.getElementById(id);if(el&&v)el.value=v;};
+  set('cNome',nome); set('cEmail',email); set('cTel',fmtTel(tel));
+  set('cCep',cep.replace(/^(\d{5})(\d{3})$/,'$1-$2')); set('cEnd',[end,bairro,cidade,uf].filter(Boolean).join(' - '));
+  set('cRep',rep); set('cRepDoc',fmtDoc(repd));
+  if((tipo==='CNPJ'||tipo==='PJ')&&document.getElementById('cTipo').value==='PF'){document.getElementById('cTipo').value='PJ';atualizaMascara();}
+  if(tipo==='CPF'&&document.getElementById('cTipo').value==='PJ'){document.getElementById('cTipo').value='PF';atualizaMascara();}
+  aviso.style.display='block';
+}
+async function buscaCep(v){
+  const cep=v.replace(/\D/g,''); if(cep.length!==8) return;
+  document.getElementById('cCep').value=cep.replace(/^(\d{5})(\d{3})$/,'$1-$2');
+  try{
+    const d=await (await fetch('https://viacep.com.br/ws/'+cep+'/json/')).json();
+    if(d.erro) return;
+    const num=document.getElementById('cNum').value;
+    document.getElementById('cEnd').value=[d.logradouro,num,d.bairro,d.localidade,d.uf].filter(Boolean).join(' - ');
+  }catch(e){}
+}
+function enviaCompra(e){
+  e.preventDefault();
+  const g=id=>document.getElementById(id).value.trim();
+  const tipo=document.getElementById('cTipo').value;
+  const msg=`*Pedido de certificado ${tipo==='PJ'?'CNPJ':'CPF'} A1*%0A`+
+    `Nome: ${g('cNome')}%0ADocumento: ${g('cDoc')}%0A`+
+    (tipo==='PJ'?`Representante: ${g('cRep')} (${g('cRepDoc')})%0A`:'')+
+    `E-mail: ${g('cEmail')}%0ACelular: ${g('cTel')}%0A`+
+    `CEP: ${g('cCep')} · Nº ${g('cNum')}%0AEndereço: ${g('cEnd')}%0A`+
+    `Valor: ${tipo==='PJ'?'R$ 190,00':'R$ 160,00'}`;
+  window.open('https://wa.me/5563992856647?text='+encodeURIComponent(decodeURIComponent(msg)).replace(/%250A/g,'%0A'),'_blank');
+  return false;
+}
+
+/* ============ proposta ============ */
+function enviaProposta(e){
+  e.preventDefault();
+  const g=id=>document.getElementById(id).value.trim();
+  const msg=`*PROPOSTA — site CGE*`+
+`\nNome: ${g('prNome')}`+
+`\nDocumento: ${g('prDoc')}`+
+`\nWhatsApp: ${g('prTel')}`+
+`\nE-mail: ${g('prEmail')||'—'}`+
+`\nCidade: ${g('prCidade')}`+
+`\nSituação: ${document.getElementById('prSituacao').value}`+
+`\nFaturamento: ${document.getElementById('prFatura').value}`+
+`\nServiço: ${document.getElementById('prServico').value}`+
+`\nObservação: ${g('prObs')||'—'}`;
+  window.open('https://wa.me/5563992856647?text='+encodeURIComponent(msg),'_blank');
+  return false;
+}
+
+/* ============ parceiro ============ */
+function enviaParceiro(e){
+  e.preventDefault();
+  const g=id=>document.getElementById(id).value.trim();
+  const msg=`*CADASTRO DE PARCEIRO — site CGE*`+
+`\nNome: ${g('pNome')}`+
+`\nCPF: ${g('pDoc')}`+
+`\nWhatsApp: ${g('pTel')}`+
+`\nE-mail: ${g('pEmail')}`+
+`\nCidade: ${g('pCidade')}`+
+`\nQuero meu acesso ao painel do parceiro.`;
+  document.getElementById('pSenha').value='';
+  window.open('https://wa.me/5563992856647?text='+encodeURIComponent(msg),'_blank');
+  return false;
+}
+
+/* ============ máscaras ============ */
+document.addEventListener('input',function(ev){
+  const el=ev.target;
+  if(el.id==='certDoc'||el.id==='cDoc'||el.id==='prDoc'||el.id==='pDoc'||el.id==='cRepDoc'){
+    const v=el.value.replace(/\D/g,'').slice(0,14); el.value=fmtDoc(v);
+  }
+  if(el.id==='cTel'||el.id==='prTel'||el.id==='pTel'){el.value=fmtTel(el.value);}
+  if(el.id==='cCep'){el.value=el.value.replace(/\D/g,'').slice(0,8).replace(/^(\d{5})(\d)/,'$1-$2');}
+});
+document.getElementById('pTel')&&document.getElementById('pTel').addEventListener('blur',e=>{});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.id==='certDoc'){e.preventDefault();buscarCertificado();}
+});
+atualizaMascara();
+
+</script>
+
+<script>
+/* menu mobile fecha ao clicar */
+document.querySelectorAll('#menu a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('menu').classList.remove('menu-aberto'));
+});
+</script>
+</body>
+</html>
