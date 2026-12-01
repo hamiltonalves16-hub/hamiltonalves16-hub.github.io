@@ -1,187 +1,779 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CGE Contabilidade & Gestão Empresarial — Contabilidade + Emissor de Notas</title>
-<meta name="description" content="CGE EMITTA: contabilidade completa com emissor de notas fiscal incluso. MEI, ME e EPP. Certificado digital A1 por videoconferência. Vilhena/RO e todo o Brasil.">
+<title>CGE Contabilidade | Contabilidade, Certificado Digital e Emissor de NF-e</title>
+<meta name="description" content="Contabilidade online para MEI, ME e EPP em Vilhena/RO e todo o Brasil. Certificado digital A1 no mesmo dia, emissor de NF-e e programa de parceiros. CRC/TO 004878/O-7.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="CGE Contabilidade — contabilidade, certificado digital e emissor de NF-e">
+<meta property="og:description" content="Seu CNPJ em até 6 dias úteis. Certificado A1 emitido no mesmo dia. Emissor de NF-e incluso.">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--preto:#0A0A0A;--preto2:#161615;--dourado:#CA983B;--amarelo:#E6AD41;--prata:#AAAAAC;--branco:#fff;--display:'Space Grotesk',sans-serif;--body:'Inter',sans-serif}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--preto);color:var(--branco);font-family:var(--body);line-height:1.6}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;background:rgba(10,10,10,.95);backdrop-filter:blur(8px);border-bottom:1px solid rgba(202,152,59,.25);z-index:50}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-.brand{display:block;line-height:1;text-decoration:none}
-.brand .cge{display:block;font-family:var(--display);font-weight:700;font-size:27px;letter-spacing:.5px;background:linear-gradient(160deg,#F0C463,#E6AD41 40%,#CA983B 70%,#8C6521);-webkit-background-clip:text;background-clip:text;color:transparent}
-.brand .sis{display:flex;align-items:center;gap:7px;font-size:9.5px;letter-spacing:.34em;color:#E8E8E8;margin-top:3px;font-weight:600}
-.brand .sis::before,.brand .sis::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#CA983B)}
-.nav a{color:var(--prata);text-decoration:none;font-weight:600;font-size:15px;margin-left:22px}
-.nav a:hover{color:var(--amarelo)}
-.nav .cta{background:linear-gradient(90deg,var(--dourado),var(--amarelo));color:var(--preto);padding:10px 20px;border-radius:999px;font-weight:700}
-.hero{padding:90px 0 70px;text-align:center;background:radial-gradient(ellipse at top,rgba(202,152,59,.12),transparent 60%)}
-.eyebrow{color:var(--dourado);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:14px}
-h1{font-family:var(--display);font-size:clamp(38px,6vw,64px);line-height:1.05;margin:18px 0}
-h1 span{color:var(--amarelo)}
-.hero p{color:var(--prata);font-size:19px;max-width:640px;margin:0 auto 34px}
-.btn{display:inline-block;background:linear-gradient(90deg,var(--dourado),var(--amarelo));color:var(--preto);font-weight:700;font-size:17px;padding:16px 34px;border-radius:999px;text-decoration:none;transition:.2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.ghost{background:transparent;border:2px solid var(--dourado);color:var(--amarelo);margin-left:12px}
-.badges{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:44px}
-.badge{background:var(--preto2);border:1px solid rgba(202,152,59,.4);border-radius:999px;padding:8px 20px;font-size:14px;color:var(--prata)}
-section{padding:70px 0}
-h2{font-family:var(--display);font-size:clamp(30px,4vw,42px);text-align:center;margin-bottom:10px}
-h2 span{color:var(--amarelo)}
-.sub{color:var(--prata);text-align:center;max-width:620px;margin:0 auto 46px;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.card{background:var(--preto2);border:1px solid rgba(202,152,59,.3);border-radius:18px;padding:30px;transition:.2s}
-.card:hover{border-color:var(--amarelo);transform:translateY(-4px)}
-.card .ic{font-size:34px}
-.card h3{font-family:var(--display);font-size:21px;margin:12px 0 8px}
-.card p{color:var(--prata);font-size:15px}
-.price{font-family:var(--display);font-size:32px;font-weight:700;color:var(--amarelo);margin:14px 0 4px}
-.price small{font-size:15px;color:var(--prata);font-weight:400}
-.card ul{list-style:none;margin:14px 0 0}
-.card li{font-size:14px;color:var(--branco);padding:5px 0;border-bottom:1px solid rgba(202,152,59,.12)}
-.card li:last-child{border:none}
-.tabela{width:100%;border-collapse:collapse;margin-top:30px}
-.tabela th{background:var(--preto2);color:var(--amarelo);font-family:var(--display);padding:14px;text-align:left;font-size:15px;border-bottom:2px solid var(--dourado)}
-.tabela td{padding:13px 14px;border-bottom:1px solid rgba(202,152,59,.15);font-size:15px}
-.tabela tr:hover td{background:rgba(202,152,59,.06)}
-.promo{background:linear-gradient(135deg,rgba(202,152,59,.15),rgba(230,173,65,.05));border:2px dashed var(--dourado);border-radius:18px;padding:40px;text-align:center;max-width:760px;margin:20px auto}
-.promo h3{font-family:var(--display);font-size:28px}
-.promo .valor{font-family:var(--display);font-size:64px;font-weight:700;color:var(--amarelo);margin:10px 0}
-.promo p{color:var(--prata)}
-.pas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:40px}
-.paso{background:var(--preto2);border:1px solid rgba(202,152,59,.3);border-radius:16px;padding:26px;text-align:center}
-.paso .n{display:inline-block;font-family:var(--display);font-weight:700;background:linear-gradient(90deg,var(--dourado),var(--amarelo));color:var(--preto);width:40px;height:40px;line-height:40px;border-radius:12px;font-size:20px}
-.paso h4{font-family:var(--display);margin:12px 0 6px;font-size:17px}
-.paso p{color:var(--prata);font-size:14px}
-footer{border-top:1px solid rgba(202,152,59,.25);padding:44px 0 30px;text-align:center;color:#777;font-size:14px}
-footer b{color:var(--prata)}
-.wa{position:fixed;right:22px;bottom:22px;background:#25D366;color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 24px;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.5);z-index:60}
-@media(max-width:700px){.nav a:not(.cta){display:none}.btn.ghost{margin:12px 0 0}}
+/* ============================================================
+   CGE CONTABILIDADE & GESTÃO EMPRESARIAL — site institucional
+   Marca: preto #0A0A0A · dourado #CA983B · amarelo #E6AD41
+   ============================================================ */
+:root{
+  --preto:#0A0A0A; --carvao:#111113; --grafite:#18181B; --grafite2:#202025;
+  --ouro:#CA983B; --ouro-claro:#E6AD41; --prata:#AAAAAC;
+  --texto:#F7F7F8; --suave:#95959C; --linha:rgba(202,152,59,.20);
+  --borda:#26262C; --ok:#2FBF71;
+  --raio:16px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  background:var(--preto); color:var(--texto); line-height:1.6;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:'Space Grotesk','Inter',sans-serif;font-weight:600;
+  letter-spacing:-.025em;line-height:1.15}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+@media(max-width:640px){.wrap{padding:0 18px}}
+
+/* ---------- topo ---------- */
+.topo{position:sticky;top:0;z-index:100;background:rgba(10,10,10,.88);
+  backdrop-filter:blur(16px);border-bottom:1px solid var(--linha)}
+.topo-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.marca{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.marca .selo{width:38px;height:38px;border:1.6px solid var(--ouro);border-radius:10px;
+  display:grid;place-items:center;color:var(--ouro);font-weight:700;font-size:13px;letter-spacing:.04em}
+.marca b{display:block;font-size:14.5px;letter-spacing:.04em;line-height:1.15;font-weight:600}
+.marca small{display:block;font-size:8.5px;letter-spacing:.18em;color:var(--suave);font-weight:500;margin-top:2px}
+nav.menu{display:flex;align-items:center;gap:4px}
+nav.menu a{padding:9px 13px;border-radius:8px;font-size:13.5px;font-weight:500;
+  color:var(--prata);transition:.16s;white-space:nowrap}
+nav.menu a:hover{color:var(--ouro);background:rgba(202,152,59,.07)}
+nav.menu a.on{color:var(--ouro)}
+.acoes-topo{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:10px;border:1px solid transparent;
+  font-size:14px;font-weight:600;cursor:pointer;transition:.18s;font-family:inherit;white-space:nowrap}
+.btn-ouro{background:linear-gradient(180deg,var(--ouro-claro),var(--ouro));color:#0A0A0A;
+  box-shadow:0 4px 20px rgba(202,152,59,.18)}
+.btn-ouro:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-linha{border-color:var(--borda);color:var(--texto);background:rgba(255,255,255,.02)}
+.btn-linha:hover{border-color:var(--ouro);color:var(--ouro)}
+.btn-zap{background:#1FB855;color:#fff}
+.btn-zap:hover{filter:brightness(1.08)}
+.btn-bloco{width:100%}
+.btn-sm{padding:9px 16px;font-size:13px}
+.btn-lg{padding:15px 30px;font-size:15.5px}
+.btn-ghost{background:none;border:none;color:var(--suave);padding:9px}
+.btn-ghost:hover{color:var(--texto)}
+.menu-mob{display:none;background:none;border:none;color:var(--texto);font-size:22px;cursor:pointer;padding:8px}
+@media(max-width:960px){
+  nav.menu{display:none}
+  .menu-mob{display:block}
+  .acoes-topo .btn-linha{display:none}
+}
+@media(max-width:480px){.acoes-topo .btn-ouro{padding:10px 16px;font-size:13px}}
+
+/* menu mobile aberto */
+.menu-aberto{display:flex!important;flex-direction:column;position:absolute;top:74px;left:0;right:0;
+  background:var(--carvao);border-bottom:1px solid var(--linha);padding:14px 20px;gap:2px;z-index:99}
+.menu-aberto a{padding:13px 10px;border-radius:8px;font-size:15px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:88px 0 76px;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-340px;left:50%;transform:translateX(-50%);
+  width:1000px;height:700px;
+  background:radial-gradient(circle,rgba(202,152,59,.13) 0%,transparent 62%);
+  pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 72%);
+  -webkit-mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 72%)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;
+  gap:60px;align-items:center}
+@media(max-width:940px){.hero-in{grid-template-columns:1fr;gap:44px}}
+.olho{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.2em;
+  color:var(--ouro);border:1px solid var(--linha);padding:7px 15px;border-radius:100px;
+  margin-bottom:24px;font-weight:600}
+.olho::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--ouro);
+  box-shadow:0 0 10px var(--ouro)}
+.hero h1{font-size:clamp(32px,4.6vw,56px);margin-bottom:20px;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;position:relative;color:var(--ouro);white-space:nowrap}
+.hero h1 em::after{content:'';position:absolute;left:0;right:0;bottom:4px;height:8px;
+  background:rgba(202,152,59,.17);border-radius:2px;z-index:-1}
+.hero .sub{font-size:17px;color:var(--suave);max-width:520px;margin-bottom:32px;line-height:1.65}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.provas{display:flex;gap:26px;flex-wrap:wrap;padding-top:26px;border-top:1px solid var(--borda)}
+.prova .n{font-size:22px;font-weight:700;color:var(--ouro);letter-spacing:-.02em}
+.prova .t{font-size:12px;color:var(--suave);letter-spacing:.02em}
+
+/* card do hero */
+.card-hero{background:linear-gradient(160deg,var(--grafite) 0%,var(--carvao) 100%);
+  border:1px solid var(--borda);border-radius:20px;padding:28px;
+  box-shadow:0 30px 70px -20px rgba(0,0,0,.85),0 0 0 1px rgba(202,152,59,.06) inset}
+.card-hero .ch-top{display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--borda)}
+.card-hero .ch-top b{font-size:14px}
+.card-hero .ch-top span{font-size:10.5px;letter-spacing:.14em;color:var(--ouro)}
+.item-p{display:flex;align-items:center;gap:13px;padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,.045)}
+.item-p:last-child{border-bottom:none}
+.item-p .ic{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(202,152,59,.1);border:1px solid var(--linha);font-size:15px;flex-shrink:0}
+.item-p .tx{flex:1;min-width:0}
+.item-p .tx b{display:block;font-size:13.5px;font-weight:600}
+.item-p .tx small{font-size:11.5px;color:var(--suave)}
+.item-p .vl{font-size:13px;font-weight:600;color:var(--ouro);white-space:nowrap}
+
+/* ---------- seções ---------- */
+section{padding:76px 0}
+.sec-topo{max-width:660px;margin-bottom:44px}
+.sec-topo .marca-sec{font-size:11px;letter-spacing:.2em;color:var(--ouro);
+  font-weight:600;margin-bottom:14px;text-transform:uppercase}
+.sec-topo h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:14px}
+.sec-topo p{color:var(--suave);font-size:16px}
+.centro{margin-left:auto;margin-right:auto;text-align:center}
+
+/* pilares */
+.pilares{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:18px}
+.pilar{background:var(--carvao);border:1px solid var(--borda);border-radius:var(--raio);
+  padding:30px 26px;transition:.22s;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.pilar::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--ouro),transparent);opacity:0;transition:.25s}
+.pilar:hover{border-color:rgba(202,152,59,.32);transform:translateY(-4px);
+  box-shadow:0 20px 44px -18px rgba(0,0,0,.8)}
+.pilar:hover::before{opacity:1}
+.pilar .num{font-size:11px;letter-spacing:.18em;color:var(--ouro);font-weight:700;margin-bottom:16px}
+.pilar .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(202,152,59,.1);border:1px solid var(--linha);font-size:21px;margin-bottom:18px}
+.pilar h3{font-size:19px;margin-bottom:9px}
+.pilar p{color:var(--suave);font-size:14px;flex:1;margin-bottom:18px;line-height:1.62}
+.pilar .link{color:var(--ouro);font-size:13.5px;font-weight:600;display:inline-flex;
+  align-items:center;gap:6px;transition:.15s}
+.pilar:hover .link{gap:10px}
+
+/* lista de benefícios */
+.lista-check{list-style:none;display:flex;flex-direction:column;gap:11px}
+.lista-check li{display:flex;gap:10px;font-size:14px;color:var(--prata);line-height:1.55}
+.lista-check li::before{content:'✓';color:var(--ok);font-weight:700;flex-shrink:0;font-size:14px}
+
+/* planos */
+.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:18px;align-items:stretch}
+.plano{background:var(--carvao);border:1px solid var(--borda);border-radius:var(--raio);
+  padding:32px 26px;display:flex;flex-direction:column;position:relative;transition:.2s}
+.plano:hover{border-color:rgba(202,152,59,.3)}
+.plano.destaque{border-color:rgba(202,152,59,.42);background:linear-gradient(170deg,rgba(202,152,59,.07),var(--carvao) 42%);
+  box-shadow:0 22px 60px -26px rgba(202,152,59,.3)}
+.plano .tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);
+  background:linear-gradient(180deg,var(--ouro-claro),var(--ouro));color:#0A0A0A;
+  font-size:10px;letter-spacing:.12em;font-weight:700;padding:5px 14px;border-radius:100px;white-space:nowrap}
+.plano h3{font-size:16px;margin-bottom:5px;letter-spacing:.01em}
+.plano .para{font-size:12.5px;color:var(--suave);min-height:36px;margin-bottom:16px}
+.plano .preco{display:flex;align-items:baseline;gap:5px;margin-bottom:4px}
+.plano .preco .moeda{font-size:15px;color:var(--suave);font-weight:500}
+.plano .preco .val{font-size:36px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.plano .preco .por{font-size:13px;color:var(--suave)}
+.plano .nota{font-size:11.5px;color:var(--suave);margin-bottom:22px;min-height:17px}
+.plano .lista-check{margin-bottom:24px;flex:1}
+.plano .lista-check li{font-size:13px}
+
+/* faixa / callout */
+.faixa{background:linear-gradient(135deg,rgba(202,152,59,.11),rgba(202,152,59,.03));
+  border:1px solid var(--linha);border-radius:var(--raio);padding:40px;
+  display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+@media(max-width:760px){.faixa{grid-template-columns:1fr;padding:30px}}
+.faixa h3{font-size:24px;margin-bottom:8px}
+.faixa p{color:var(--suave);font-size:14.5px;max-width:560px}
+
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;counter-reset:p}
+.passo{position:relative;padding-left:52px}
+.passo::before{counter-increment:p;content:counter(p);position:absolute;left:0;top:0;
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid var(--linha);color:var(--ouro);font-size:14px;font-weight:700;
+  background:rgba(202,152,59,.07)}
+.passo h4{font-size:15px;margin-bottom:6px}
+.passo p{font-size:13.5px;color:var(--suave)}
+
+/* depoimentos */
+.depos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.depo{background:var(--carvao);border:1px solid var(--borda);border-radius:var(--raio);padding:26px}
+.depo .est{color:var(--ouro);font-size:13px;letter-spacing:2px;margin-bottom:12px}
+.depo p{font-size:14px;color:var(--prata);line-height:1.65;margin-bottom:16px;font-style:italic}
+.depo .quem{display:flex;align-items:center;gap:10px}
+.depo .av{width:34px;height:34px;border-radius:50%;background:rgba(202,152,59,.14);
+  border:1px solid var(--linha);display:grid;place-items:center;color:var(--ouro);
+  font-size:12px;font-weight:700}
+.depo .quem b{display:block;font-size:13px}
+.depo .quem small{font-size:11.5px;color:var(--suave)}
+
+/* faq */
+.faq{max-width:760px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--borda);padding:18px 0}
+.faq summary{cursor:pointer;font-size:15.5px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--ouro);font-size:20px;font-weight:400;flex-shrink:0}
+.faq details[open] summary::after{content:'−'}
+.faq details p{color:var(--suave);font-size:14px;padding-top:12px;line-height:1.7}
+
+/* contato/rodapé */
+.contato{background:var(--carvao);border-top:1px solid var(--borda);padding:64px 0 40px}
+.rod-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:44px}
+@media(max-width:860px){.rod-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:520px){.rod-grid{grid-template-columns:1fr}}
+.rod-grid h5{font-size:11px;letter-spacing:.16em;color:var(--ouro);margin-bottom:16px;font-weight:700}
+.rod-grid ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.rod-grid ul a,.rod-grid ul li{font-size:13.5px;color:var(--suave);transition:.15s}
+.rod-grid ul a:hover{color:var(--ouro)}
+.rod-base{border-top:1px solid var(--borda);padding-top:26px;display:flex;
+  justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--suave)}
+.rod-base b{color:var(--texto)}
+
+/* whatsapp flutuante */
+.zap-flut{position:fixed;right:22px;bottom:22px;z-index:90;width:56px;height:56px;
+  border-radius:50%;background:#1FB855;display:grid;place-items:center;
+  box-shadow:0 8px 28px rgba(31,184,85,.4);transition:.2s}
+.zap-flut:hover{transform:scale(1.07)}
+.zap-flut svg{width:28px;height:28px;fill:#fff}
+
+/* util */
+.ouro{color:var(--ouro)}
+.suave{color:var(--suave)}
+.mt{display:block;margin-top:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:860px){.grid2{grid-template-columns:1fr;gap:28px}}
+.tag-sec{display:inline-block;font-size:10.5px;letter-spacing:.14em;padding:5px 12px;
+  border-radius:100px;border:1px solid var(--linha);color:var(--ouro);font-weight:600;margin-bottom:14px}
+
 </style>
 </head>
 <body>
-<header>
-<div class="wrap nav">
-<a href="index.html" class="brand"><span class="cge">CGE</span><span class="sis">SISTEMAS</span></a>
-<div>
-<a href="#servicos">Serviços</a>
-<a href="#precos">Planos</a>
-<a href="certificado.html">Certificado</a>
-<a href="#parceiros">Seja Parceiro</a>
-<a href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Vim%20do%20site%20CGECONTABIL" class="cta">Falar no WhatsApp</a>
-</div>
-</div>
+
+<header class="topo">
+  <div class="wrap topo-in">
+    <a href="#" class="marca">
+      <div class="selo">CGE</div>
+      <div><b>CGE CONTABILIDADE</b><small>GESTÃO EMPRESARIAL</small></div>
+    </a>
+
+    <nav class="menu" id="menu">
+      <a href="#contabilidade">Contabilidade</a>
+      <a href="#certificado">Certificado Digital</a>
+      <a href="#emissor">Emissor NF-e</a>
+      <a href="#parceiros">Seja Parceiro</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+
+    <div class="acoes-topo">
+      <a href="https://hamiltonalves16-hub.github.io/sistema.html" class="btn btn-linha btn-sm">Área do cliente</a>
+      <a href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Quero%20falar%20com%20a%20CGE" class="btn btn-ouro btn-sm" target="_blank" rel="noopener">Falar agora</a>
+      <button class="menu-mob" onclick="document.getElementById('menu').classList.toggle('menu-aberto')" aria-label="Menu">☰</button>
+    </div>
+  </div>
 </header>
+
+<!-- ================= HERO ================= -->
 <section class="hero">
-<div class="wrap">
-<div class="eyebrow">CGE Contabilidade &amp; Gestão Empresarial · Vilhena/RO</div>
-<h1>Contabilidade completa com <span>emissor de notas incluso.</span></h1>
-<p>Imposto em dia, notas emitidas em segundos e contador responsável com CRC. Do MEI à EPP — presencial em Vilhena ou 100% online para todo o Brasil.</p>
-<a class="btn" href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Vim%20do%20site%20CGECONTABIL">Quero contratar 📲</a>
-<a class="btn ghost" href="certificado.html">Certificado digital 🪪</a>
-<div class="badges">
-<span class="badge">✅ Contador responsável CRC</span>
-<span class="badge">⚡ Notas em segundos</span>
-<span class="badge">🪪 Certificado por videoconferência</span>
-<span class="badge">🇧🇷 Atendimento em todo o Brasil</span>
-</div>
-</div>
+  <div class="wrap hero-in">
+    <div>
+      <span class="olho">CRC/TO 004878/O-7 · DESDE 2019</span>
+      <h1>Sua empresa com a<br>contabilidade <em>em ordem</em>.</h1>
+      <p class="sub">
+        Contabilidade, certificado digital e emissor de nota fiscal num lugar só.
+        Você abre o CNPJ em até 6 dias úteis, emite certificado no mesmo dia e
+        ainda conta com um contador de verdade do outro lado.
+      </p>
+      <div class="btns">
+        <a href="https://wa.me/5563992856647?text=Quero%20abrir%20minha%20empresa" class="btn btn-ouro btn-lg" target="_blank" rel="noopener">Abrir minha empresa</a>
+        <a href="#planos" class="btn btn-linha btn-lg">Ver planos e preços</a>
+      </div>
+      <div class="provas">
+        <div class="prova"><div class="n">+200</div><div class="t">empresas atendidas</div></div>
+        <div class="prova"><div class="n">6 dias</div><div class="t">para abrir o CNPJ</div></div>
+        <div class="prova"><div class="n">Mesmo dia</div><div class="t">certificado A1</div></div>
+        <div class="prova"><div class="n">100%</div><div class="t">digital</div></div>
+      </div>
+    </div>
+
+    <div class="card-hero">
+      <div class="ch-top">
+        <b>O que você resolve aqui</b>
+        <span>4 SERVIÇOS</span>
+      </div>
+      <div class="item-p">
+        <div class="ic">📊</div>
+        <div class="tx"><b>Contabilidade completa</b><small>MEI, ME e EPP · Simples Nacional</small></div>
+        <div class="vl">a partir de R$ 129</div>
+      </div>
+      <div class="item-p">
+        <div class="ic">🔐</div>
+        <div class="tx"><b>Certificado digital A1</b><small>CPF ou CNPJ · emitido no mesmo dia</small></div>
+        <div class="vl">R$ 160 / R$ 190</div>
+      </div>
+      <div class="item-p">
+        <div class="ic">🧾</div>
+        <div class="tx"><b>Emissor de NF-e</b><small>NF-e, NFC-e, NFS-e, CT-e e MDF-e</small></div>
+        <div class="vl">incluso</div>
+      </div>
+      <div class="item-p">
+        <div class="ic">🤝</div>
+        <div class="tx"><b>Programa de parceiros</b><small>Indique e receba comissão todo mês</small></div>
+        <div class="vl">até 30%</div>
+      </div>
+      <a href="https://wa.me/5563992856647?text=Quero%20atendimento%20da%20CGE" class="btn btn-ouro btn-bloco mt" target="_blank" rel="noopener">Falar com um especialista</a>
+    </div>
+  </div>
 </section>
-<section id="servicos">
-<div class="wrap">
-<h2>Nossos <span>produtos e serviços</span></h2>
-<p class="sub">Solução completa: a empresa contrata a contabilidade e já sai emitindo notas — sem pagar nada a mais pelo emissor.</p>
-<div class="grid">
-<div class="card">
-<div class="ic">🧾</div>
-<h3>Contabilidade + Emissor</h3>
-<div class="price">R$ 129,99<small>/mês</small></div>
-<p>a partir de — MEI</p>
-<ul><li>✔ DAS e impostos em dia</li><li>✔ Emissor de notas incluso</li><li>✔ Contador responsável</li></ul>
-</div>
-<a href="certificado.html" style="text-decoration:none;color:inherit">
-<div class="card">
-<div class="ic">🪪</div>
-<h3>Certificado Digital A1</h3>
-<div class="price">R$ 160<small> PF · R$ 190 PJ</small></div>
-<p>por videoconferência — sem sair de casa</p>
-<ul><li>✔ Basta CNH válida</li><li>✔ Validade 1 ano</li><li>✔ Renovação automática 5 anos</li></ul>
-<p style="margin-top:14px;color:var(--amarelo);font-weight:700">Pedir meu certificado →</p>
-</div>
-</a>
-<div class="card">
-<div class="ic">🏢</div>
-<h3>Abertura de Empresa</h3>
-<div class="price">Honorário R$ 0<small> com contabilidade</small></div>
-<p>abrimos sua PJ funcionando</p>
-<ul><li>✔ CNPJ + contrato social</li><li>✔ Taxas oficiais por sua conta</li><li>✔ 100% digital</li></ul>
-</div>
-<div class="card">
-<div class="ic">🤝</div>
-<h3>Seja Parceiro CGE EMITTA</h3>
-<div class="price">20% a 30%<small> de comissão</small></div>
-<p>renda recorrente com nossa estrutura</p>
-<ul><li>✔ Kit comercial completo</li><li>✔ Treinamento + suporte</li><li>✔ Investimento R$ 5.000 abonado</li></ul>
-</div>
-</div>
-</div>
+
+<!-- ================= PILARES ================= -->
+<section id="servicos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">O QUE FAZEMOS</div>
+      <h2>Quatro serviços, um só escritório</h2>
+      <p>Você não precisa de quatro fornecedores. A CGE resolve do CNPJ à nota fiscal.</p>
+    </div>
+
+    <div class="pilares">
+      <a href="#contabilidade" class="pilar">
+        <div class="num">01</div>
+        <div class="ic">📊</div>
+        <h3>Contabilidade</h3>
+        <p>Abertura de empresa, troca de contador, apuração de impostos, folha de pagamento e obrigações acessórias sem dor de cabeça.</p>
+        <span class="link">Conhecer →</span>
+      </a>
+
+      <a href="#certificado" class="pilar">
+        <div class="num">02</div>
+        <div class="ic">🔐</div>
+        <h3>Certificado Digital</h3>
+        <p>Certificado A1 para CPF ou CNPJ, emitido por videoconferência. Você assina documentos e emite notas no mesmo dia.</p>
+        <span class="link">Comprar agora →</span>
+      </a>
+
+      <a href="#emissor" class="pilar">
+        <div class="num">03</div>
+        <div class="ic">🧾</div>
+        <h3>Emissor de NF-e</h3>
+        <p>Sistema para emitir NF-e, NFC-e, NFS-e, CT-e e MDF-e. Integrado à contabilidade, sem digitar nada duas vezes.</p>
+        <span class="link">Ver como funciona →</span>
+      </a>
+
+      <a href="#parceiros" class="pilar">
+        <div class="num">04</div>
+        <div class="ic">🤝</div>
+        <h3>Seja Parceiro</h3>
+        <p>Indique clientes e receba comissão recorrente todo mês. Material pronto, treinamento e painel para acompanhar.</p>
+        <span class="link">Quero ser parceiro →</span>
+      </a>
+    </div>
+  </div>
 </section>
-<section id="precos" style="background:var(--preto2)">
-<div class="wrap">
-<h2>Planos <span>CGE EMITTA</span></h2>
-<p class="sub">Preço fechado, sem surpresa. Todos com emissor de notas incluso e suporte.</p>
-<table class="tabela">
-<tr><th>Plano</th><th>Mensalidade</th><th>Perfil do cliente</th><th>O que inclui</th></tr>
-<tr><td><b>MEI</b></td><td><b style="color:var(--amarelo)">R$ 129,99/mês</b></td><td>MEI · 1 funcionário</td><td>Contabilidade + emissor completo</td></tr>
-<tr><td><b>ME</b></td><td><b style="color:var(--amarelo)">R$ 299,99/mês</b></td><td>ME · 2 funcionários · até R$ 30 mil/mês</td><td>Contabilidade + emissor completo</td></tr>
-<tr><td><b>EPP</b></td><td><b style="color:var(--amarelo)">R$ 399,00/mês</b></td><td>EPP · 3 funcionários · até R$ 70 mil/mês</td><td>Contabilidade + emissor completo</td></tr>
-</table>
-</div>
+
+<!-- ================= CONTABILIDADE ================= -->
+<section id="contabilidade" style="background:var(--carvao);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap grid2">
+    <div>
+      <span class="tag-sec">SERVIÇO 01</span>
+      <div class="sec-topo" style="margin-bottom:26px">
+        <h2>Contabilidade que você entende</h2>
+        <p>Sem boleto surpresa, sem taxa escondida. Você recebe o imposto do mês, o que foi pago e o que sobrou — em linguagem de gente.</p>
+      </div>
+      <ul class="lista-check">
+        <li>Abertura de empresa em até 6 dias úteis</li>
+        <li>Abertura de MEI, ME e EPP</li>
+        <li>Troca de contador sem custo de migração</li>
+        <li>Apuração do Simples Nacional e DAS</li>
+        <li>Folha de pagamento e pró-labore</li>
+        <li>Declarações: DEFIS, DCTFWeb, EFD-Reinf</li>
+        <li>Balanço, DRE e ECD/ECF anual</li>
+        <li>Encerramento e alteração contratual</li>
+      </ul>
+      <a href="https://wa.me/5563992856647?text=Quero%20trocar%20de%20contador" class="btn btn-ouro mt" target="_blank" rel="noopener">Falar sobre contabilidade</a>
+    </div>
+
+    <div class="planos" style="grid-template-columns:1fr">
+      <div class="plano">
+        <h3>MEI</h3>
+        <div class="para">Para quem fatura até R$ 81 mil por ano</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">129</span><span class="por">/mês</span></div>
+        <div class="nota">Declaração anual e DAS inclusos</div>
+        <ul class="lista-check">
+          <li>DAS mensal em dia</li>
+          <li>Declaração Anual (DASN-SIMEI)</li>
+          <li>Orientação sobre limite de faturamento</li>
+          <li>Atendimento por WhatsApp</li>
+        </ul>
+        <a href="https://wa.me/5563992856647?text=Quero%20o%20plano%20MEI" class="btn btn-linha btn-bloco" target="_blank" rel="noopener">Contratar MEI</a>
+      </div>
+
+      <div class="plano destaque">
+        <span class="tag">MAIS CONTRATADO</span>
+        <h3>ME / EPP</h3>
+        <div class="para">Simples Nacional para empresas de serviço e comércio</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">299</span><span class="por">/mês</span></div>
+        <div class="nota">Emissor de NF-e incluso</div>
+        <ul class="lista-check">
+          <li>Tudo do plano MEI</li>
+          <li>Apuração do Simples Nacional</li>
+          <li>Folha de pagamento e pró-labore</li>
+          <li>Emissor de NF-e incluso</li>
+          <li>Balanço e DRE trimestral</li>
+          <li>Contador responsável direto</li>
+        </ul>
+        <a href="https://wa.me/5563992856647?text=Quero%20o%20plano%20ME" class="btn btn-ouro btn-bloco" target="_blank" rel="noopener">Contratar ME/EPP</a>
+      </div>
+    </div>
+  </div>
 </section>
+
+<!-- ================= CERTIFICADO ================= -->
+<section id="certificado">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">SERVIÇO 02</div>
+      <h2>Certificado Digital A1</h2>
+      <p>Emitido por videoconferência, no mesmo dia. Serve para assinar documentos, emitir nota fiscal e acessar sistemas do governo.</p>
+    </div>
+
+    <div class="planos" style="max-width:820px;margin:0 auto 40px">
+      <div class="plano">
+        <h3>CPF · Pessoa Física</h3>
+        <div class="para">e-CPF A1 — para você, profissional ou sócio</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">160</span><span class="por">à vista</span></div>
+        <div class="nota">Validade de 1 ano</div>
+        <ul class="lista-check">
+          <li>Emissão por videoconferência</li>
+          <li>Sem sair de casa</li>
+          <li>Funciona em Windows, Mac e Linux</li>
+          <li>Suporte na instalação</li>
+        </ul>
+        <a href="https://hamiltonalves16-hub.github.io/sistema.html" class="btn btn-linha btn-bloco">Comprar CPF</a>
+      </div>
+
+      <div class="plano destaque">
+        <span class="tag">PARA EMPRESA</span>
+        <h3>CNPJ · Pessoa Jurídica</h3>
+        <div class="para">e-CNPJ A1 — para emitir nota e assinar pela empresa</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">190</span><span class="por">à vista</span></div>
+        <div class="nota">Validade de 1 ano</div>
+        <ul class="lista-check">
+          <li>Representante legal na vídeo</li>
+          <li>Emissão no mesmo dia</li>
+          <li>Nota fiscal liberada na hora</li>
+          <li>Suporte na instalação</li>
+        </ul>
+        <a href="https://hamiltonalves16-hub.github.io/sistema.html" class="btn btn-ouro btn-bloco">Comprar CNPJ</a>
+      </div>
+    </div>
+
+    <div class="passos">
+      <div class="passo">
+        <h4>Escolha e pague</h4>
+        <p>CPF ou CNPJ. Pagamento no PIX, na hora.</p>
+      </div>
+      <div class="passo">
+        <h4>Envie a CNH</h4>
+        <p>Uma foto do documento e a selfie de confirmação.</p>
+      </div>
+      <div class="passo">
+        <h4>Agende a vídeo</h4>
+        <p>Você escolhe o dia e a hora. Leva 10 minutos.</p>
+      </div>
+      <div class="passo">
+        <h4>Use na hora</h4>
+        <p>O certificado fica pronto e você já pode assinar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EMISSOR ================= -->
+<section id="emissor" style="background:var(--carvao);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap grid2">
+    <div>
+      <span class="tag-sec">SERVIÇO 03</span>
+      <div class="sec-topo" style="margin-bottom:26px">
+        <h2>Emissor de nota fiscal</h2>
+        <p>Um sistema só, todas as notas. Emita em segundos, do computador ou do celular — e a contabilidade recebe tudo automaticamente.</p>
+      </div>
+      <ul class="lista-check">
+        <li>NF-e, NFC-e, NFS-e, CT-e, CT-e OS e MDF-e</li>
+        <li>Integrado com a sua apuração</li>
+        <li>Sem instalar programa: funciona no navegador</li>
+        <li>Cancelamento e carta de correção</li>
+        <li>Relatórios de faturamento prontos</li>
+        <li>Suporte com quem faz a sua contabilidade</li>
+      </ul>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
+        <a href="https://wa.me/5563992856647?text=Quero%20conhecer%20o%20emissor%20de%20NF-e" class="btn btn-ouro" target="_blank" rel="noopener">Quero o emissor</a>
+        <a href="#planos" class="btn btn-linha">Ver no plano</a>
+      </div>
+    </div>
+
+    <div class="card-hero">
+      <div class="ch-top"><b>Tipos de nota</b><span>DOCUMENTOS FISCAIS</span></div>
+      <div class="item-p"><div class="ic">🧾</div><div class="tx"><b>NF-e</b><small>Venda para empresa (mercadoria)</small></div><div class="vl">✓</div></div>
+      <div class="item-p"><div class="ic">🛒</div><div class="tx"><b>NFC-e</b><small>Venda ao consumidor no balcão</small></div><div class="vl">✓</div></div>
+      <div class="item-p"><div class="ic">💼</div><div class="tx"><b>NFS-e</b><small>Prestação de serviço</small></div><div class="vl">✓</div></div>
+      <div class="item-p"><div class="ic">🚚</div><div class="tx"><b>CT-e · MDF-e</b><small>Transporte de carga</small></div><div class="vl">✓</div></div>
+      <div class="item-p"><div class="ic">🔗</div><div class="tx"><b>Integração</b><small>Direto com a sua contabilidade</small></div><div class="vl">✓</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARCEIROS ================= -->
 <section id="parceiros">
-<div class="wrap">
-<h2>Seja <span>Parceiro CGE EMITTA</span></h2>
-<p class="sub">Construa uma carteira de renda recorrente vendendo contabilidade com emissor incluso — com toda a retaguarda da CGE.</p>
-<div class="pas">
-<div class="paso"><span class="n">1</span><h4>Adesão</h4><p>Assine a proposta e entre na rede. Nível inicial: 20% de comissão.</p></div>
-<div class="paso"><span class="n">2</span><h4>Kit + Treinamento</h4><p>Receba apresentações, posts, roteiros e acesso ao painel do parceiro.</p></div>
-<div class="paso"><span class="n">3</span><h4>Venda</h4><p>Prospere no seu mercado com nossa retaguarda técnica e contábil.</p></div>
-<div class="paso"><span class="n">4</span><h4>Ganhe sempre</h4><p>Comissão recorrente todo mês. 100 clientes = até R$ 9.000/mês.</p></div>
-</div>
-<div style="text-align:center;margin-top:34px">
-<a class="btn" href="https://wa.me/5563992856647?text=Quero%20ser%20parceiro%20CGE%20EMITTA!">Quero ser parceiro 🤝</a>
-<p style="color:var(--prata);font-size:14px;margin-top:12px">Já é parceiro? <a href="https://appemitta.cgecontabil.com.br/login" style="color:var(--amarelo)">Acessar painel →</a></p>
-</div>
-</div>
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">SERVIÇO 04</div>
+      <h2>Ganhe indicando clientes</h2>
+      <p>Você indica, a gente atende, e você recebe comissão todo mês enquanto o cliente ficar. Simples assim.</p>
+    </div>
+
+    <div class="pilares" style="margin-bottom:38px">
+      <div class="pilar">
+        <div class="num">NÍVEL 1</div>
+        <div class="ic">🥉</div>
+        <h3>Consultor</h3>
+        <p>Começou agora. Indica clientes e acompanha tudo pelo painel do parceiro.</p>
+        <span class="link ouro" style="font-size:20px;font-weight:700">20%</span>
+      </div>
+      <div class="pilar">
+        <div class="num">NÍVEL 2</div>
+        <div class="ic">🥈</div>
+        <h3>Pro</h3>
+        <p>A partir de 15 clientes ativos. Material personalizado e suporte prioritário.</p>
+        <span class="link ouro" style="font-size:20px;font-weight:700">25%</span>
+      </div>
+      <div class="pilar">
+        <div class="num">NÍVEL 3</div>
+        <div class="ic">🥇</div>
+        <h3>Estratégico</h3>
+        <p>A partir de 30 clientes. Condição especial, treinamento e campanhas conjuntas.</p>
+        <span class="link ouro" style="font-size:20px;font-weight:700">30%</span>
+      </div>
+    </div>
+
+    <div class="faixa">
+      <div>
+        <h3>Quer começar hoje?</h3>
+        <p>Manda uma mensagem que eu te explico como funciona, mando o material pronto e crio seu acesso ao painel de parceiro.</p>
+      </div>
+      <a href="https://wa.me/5563992856647?text=Quero%20ser%20parceiro%20da%20CGE" class="btn btn-ouro btn-lg" target="_blank" rel="noopener">Quero ser parceiro</a>
+    </div>
+  </div>
 </section>
-<section id="contato" style="background:var(--preto2)">
-<div class="wrap" style="text-align:center">
-<h2>Fale <span>conosco</span></h2>
-<p class="sub">Atendimento presencial em Vilhena/RO — e online para todo o Brasil.</p>
-<div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px">
-<a class="btn" href="https://wa.me/5563992856647">📲 WhatsApp (63) 99285-6647</a>
-<a class="btn ghost" href="https://wa.me/5569993298629">📲 (69) 99329-8629</a>
-</div>
-<p style="margin-top:26px;color:var(--prata);font-size:16px">📍 Av. Benno Luiz Graebin, 5939 — Sala 02 · Vilhena/RO</p>
-<p style="color:var(--prata);font-size:15px">✉️ cge.contabilidade.gestao@gmail.com</p>
-</div>
+
+<!-- ================= PLANOS ================= -->
+<section id="planos" style="background:var(--carvao);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">PLANOS</div>
+      <h2>Preço claro, sem surpresa</h2>
+      <p>Mensalidade fixa. O imposto você paga ao governo, não a nós.</p>
+    </div>
+
+    <div class="planos">
+      <div class="plano">
+        <h3>MEI</h3>
+        <div class="para">Fatura até R$ 81 mil/ano</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">129</span><span class="por">/mês</span></div>
+        <div class="nota">Sem taxa de adesão</div>
+        <ul class="lista-check">
+          <li>DAS mensal</li>
+          <li>Declaração anual</li>
+          <li>Abertura inclusa</li>
+          <li>Atendimento WhatsApp</li>
+        </ul>
+        <a href="https://wa.me/5563992856647?text=Plano%20MEI" class="btn btn-linha btn-bloco" target="_blank" rel="noopener">Começar</a>
+      </div>
+
+      <div class="plano destaque">
+        <span class="tag">MELHOR ESCOLHA</span>
+        <h3>ME · Simples</h3>
+        <div class="para">Serviço ou comércio no Simples</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">299</span><span class="por">/mês</span></div>
+        <div class="nota">Emissor de NF-e incluso</div>
+        <ul class="lista-check">
+          <li>Tudo do MEI</li>
+          <li>Apuração do Simples</li>
+          <li>Folha e pró-labore</li>
+          <li>Emissor de NF-e</li>
+          <li>Balanço trimestral</li>
+        </ul>
+        <a href="https://wa.me/5563992856647?text=Plano%20ME" class="btn btn-ouro btn-bloco" target="_blank" rel="noopener">Começar</a>
+      </div>
+
+      <div class="plano">
+        <h3>EPP</h3>
+        <div class="para">Faturamento acima de R$ 360 mil/ano</div>
+        <div class="preco"><span class="moeda">R$</span><span class="val">399</span><span class="por">/mês</span></div>
+        <div class="nota">Com emissor e folha</div>
+        <ul class="lista-check">
+          <li>Tudo do ME</li>
+          <li>Balanço mensal</li>
+          <li>Planejamento tributário</li>
+          <li>Reunião mensal</li>
+          <li>Suporte prioritário</li>
+        </ul>
+        <a href="https://wa.me/5563992856647?text=Plano%20EPP" class="btn btn-linha btn-bloco" target="_blank" rel="noopener">Começar</a>
+      </div>
+    </div>
+
+    <div class="faixa" style="margin-top:26px">
+      <div>
+        <h3>Certificado + contabilidade</h3>
+        <p>Contratando o pacote, o certificado A1 do primeiro ano sai com desconto — e o emissor já entra incluído.</p>
+      </div>
+      <a href="https://wa.me/5563992856647?text=Quero%20o%20pacote%20completo" class="btn btn-ouro" target="_blank" rel="noopener">Ver condição</a>
+    </div>
+  </div>
 </section>
-<footer>
-<div class="wrap">
-<p><b>CGE EMITTA</b> · CGE Contabilidade &amp; Gestão Empresarial</p>
-<p style="margin-top:6px">Responsável Técnico: Hamilton Alves — Contador · CRC 004878/O-7</p>
-<p style="margin-top:10px"><b style="color:var(--amarelo)">Pedidos 24 horas</b> · todo dia, a qualquer hora</p>
-<p style="margin-top:4px"><b style="color:var(--amarelo)">Atendimento e dúvidas:</b> segunda a sexta, 08h às 18h</p>
-<p style="margin-top:6px">© 2026 · CGECONTABIL.COM.BR — Tecnologia para emitir. Estrutura para crescer.</p>
-</div>
-</footer>
-<a class="wa" href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Vim%20do%20site">💬 Fale conosco</a>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">QUEM JÁ É CLIENTE</div>
+      <h2>O que dizem da CGE</h2>
+    </div>
+    <div class="depos">
+      <div class="depo">
+        <div class="est">★★★★★</div>
+        <p>"Resolvi o certificado e a abertura da empresa no mesmo mês. Nada de fila, nada de papelada."</p>
+        <div class="quem"><div class="av">VS</div><div><b>Cliente CGE</b><small>Comércio · Vilhena/RO</small></div></div>
+      </div>
+      <div class="depo">
+        <div class="est">★★★★★</div>
+        <p>"Troquei de contador e não paguei nada pela migração. A diferença apareceu no primeiro imposto."</p>
+        <div class="quem"><div class="av">RC</div><div><b>Cliente CGE</b><small>Serviços · Vilhena/RO</small></div></div>
+      </div>
+      <div class="depo">
+        <div class="est">★★★★★</div>
+        <p>"O emissor de nota junto com a contabilidade economiza umas três horas por semana."</p>
+        <div class="quem"><div class="av">AL</div><div><b>Cliente CGE</b><small>Comércio · Cerejeiras/RO</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" style="background:var(--carvao);border-top:1px solid var(--borda)">
+  <div class="wrap">
+    <div class="sec-topo centro">
+      <div class="marca-sec">DÚVIDAS</div>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Quanto tempo leva para abrir minha empresa?</summary>
+        <p>Em média 6 dias úteis, contando Junta Comercial e Receita Federal. MEI sai mais rápido, em 2 a 3 dias.</p>
+      </details>
+      <details>
+        <summary>Preciso trocar de contador? Como funciona?</summary>
+        <p>Não. A CGE pede a documentação do contador atual e faz a migração. Você não paga nada pela troca e não fica sem atendimento em nenhum momento.</p>
+      </details>
+      <details>
+        <summary>O certificado digital é aceito em qualquer lugar?</summary>
+        <p>Sim. É emitido por Autoridade Certificadora credenciada à ICP-Brasil, com validade nacional — serve para Receita Federal, prefeituras, bancos, eSocial e assinatura de contratos.</p>
+      </details>
+      <details>
+        <summary>O emissor de nota fiscal é pago à parte?</summary>
+        <p>Não, nos planos ME e EPP ele já vem incluso. No MEI, é cobrado separado ou entra no pacote de certificado.</p>
+      </details>
+      <details>
+        <summary>Preciso estar em Vilhena para ser cliente?</summary>
+        <p>Não. O atendimento é 100% digital e atendemos clientes em todo o Brasil. Se você estiver por aqui, também podemos marcar uma reunião presencial.</p>
+      </details>
+      <details>
+        <summary>Como funciona o programa de parceiros?</summary>
+        <p>Você indica clientes com seu link, a CGE atende e você recebe comissão sobre a venda e sobre a mensalidade enquanto o cliente ficar. O pagamento é mensal, via PIX.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="faixa" style="margin-bottom:52px">
+      <div>
+        <h3>Fale com a gente agora</h3>
+        <p>Resposta em minutos no WhatsApp, de segunda a sexta, das 8h às 18h. Sem robô: quem responde é a equipe do escritório.</p>
+      </div>
+      <a href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Vim%20pelo%20site" class="btn btn-zap btn-lg" target="_blank" rel="noopener">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.1 15 3.7 13.5 3.7 12c0-4.6 3.7-8.3 8.3-8.3s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+
+    <div class="rod-grid">
+      <div>
+        <a href="#" class="marca" style="margin-bottom:16px">
+          <div class="selo">CGE</div>
+          <div><b>CGE CONTABILIDADE</b><small>GESTÃO EMPRESARIAL</small></div>
+        </a>
+        <p class="suave" style="font-size:13.5px;max-width:300px;margin-top:14px">
+          Contabilidade, certificado digital e emissor de nota fiscal para empresas de Rondônia e de todo o Brasil.
+        </p>
+        <p class="suave" style="font-size:12.5px;margin-top:14px">
+          Hamilton Alves de Sousa<br>CRC/TO 004878/O-7
+        </p>
+      </div>
+
+      <div>
+        <h5>SERVIÇOS</h5>
+        <ul>
+          <li><a href="#contabilidade">Contabilidade</a></li>
+          <li><a href="#certificado">Certificado Digital</a></li>
+          <li><a href="#emissor">Emissor de NF-e</a></li>
+          <li><a href="#parceiros">Programa de Parceiros</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>ATENDIMENTO</h5>
+        <ul>
+          <li><a href="https://wa.me/5563992856647" target="_blank" rel="noopener">(63) 99285-6647</a></li>
+          <li><a href="mailto:cge.emitta@gmail.com">cge.emitta@gmail.com</a></li>
+          <li>Seg a sex · 8h às 18h</li>
+          <li><a href="https://hamiltonalves16-hub.github.io/sistema.html">Área do cliente</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>ONDE ESTAMOS</h5>
+        <ul>
+          <li>Vilhena · Rondônia</li>
+          <li>Araguaína · Tocantins</li>
+          <li>Atendimento em todo o Brasil</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rod-base">
+      <div>© 2026 <b>CGE Contabilidade e Gestão Empresarial</b> · CNPJ 19.819.476/0001-87</div>
+      <div>Certificados emitidos por AC credenciada à ICP-Brasil</div>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/5563992856647?text=Ol%C3%A1!%20Vim%20pelo%20site" class="zap-flut" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.1 15 3.7 13.5 3.7 12c0-4.6 3.7-8.3 8.3-8.3s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+</a>
+
+<script>
+/* menu mobile fecha ao clicar */
+document.querySelectorAll('#menu a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('menu').classList.remove('menu-aberto'));
+});
+</script>
 </body>
 </html>
