@@ -14,7 +14,17 @@
    "pedido": 794454,
    "uuid": "01a231b2-47e5-7344-9c5c-ef8673824973",
    "codigo": "UBUTC7"
+  },
+  {
+   "pedido": 794616,
+   "uuid": "01a231e3-dc1c-70e3-994b-3f12b05e1b77",
+   "codigo": "VM52WC"
+  },
+  {
+   "pedido": 794617,
+   "uuid": "01a231e3-f88d-7045-9738-32eb56c995fa",
+   "codigo": "MR7A2V"
   }
  ],
- "atualizado": "2026-12-01 10:05"
+ "atualizado": "2026-12-01 11:45"
 }
