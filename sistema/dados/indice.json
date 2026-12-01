@@ -1,0 +1,7 @@
+{
+ "aviso": "Este arquivo e gerado por scripts/gera_site_dados.py + scripts/empacota_site.py",
+ "gerado_em": "2026-12-01T12:26",
+ "clientes": 75,
+ "pedidos": 99,
+ "observacao": "O site completo fica em sistema.html (dados cifrados embutidos)."
+}
