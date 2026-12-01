@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certificado Digital A1 — CGE EMITTA</title>
+<meta name="description" content="Certificado digital A1 para CPF e CNPJ. Emissão por videoconferência, com suporte do escritório contábil.">
+<style>
+:root{--preto:#0A0A0A;--ouro:#CA983B;--texto:#F5F5F5;--suave:#94949A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--preto);color:var(--texto);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  min-height:100vh;display:grid;place-items:center;padding:24px;line-height:1.6}
+.caixa{max-width:430px;text-align:center}
+.selo{width:58px;height:58px;border:2px solid var(--ouro);border-radius:15px;margin:0 auto 24px;
+  display:grid;place-items:center;color:var(--ouro);font-weight:700;letter-spacing:.06em;font-size:15px}
+h1{font-size:23px;font-weight:600;margin-bottom:10px;letter-spacing:-.02em}
+p{color:var(--suave);font-size:14.5px;margin-bottom:24px}
+.barra{height:4px;background:#1C1C20;border-radius:99px;overflow:hidden;margin-bottom:13px}
+.prog{height:100%;width:0;background:linear-gradient(90deg,var(--ouro),#E6AD41);
+  border-radius:99px;transition:width .3s}
+.status{font-size:12.5px;color:var(--suave);min-height:20px}
+.erro{color:#FF7A7E;font-size:13.5px;line-height:1.75;text-align:left}
+.erro code{background:#1C1C20;padding:2px 6px;border-radius:5px;font-size:12px;word-break:break-all}
+.botao{display:inline-block;margin-top:20px;padding:12px 26px;border-radius:10px;
+  background:linear-gradient(180deg,#E6AD41,var(--ouro));color:#0A0A0A;font-weight:600;
+  font-size:14px;text-decoration:none;cursor:pointer;border:none;font-family:inherit}
+</style>
+</head>
+<body>
+<div class="caixa">
+  <div class="selo">CGE</div>
+  <h1 id="tit">Preparando o sistema</h1>
+  <p id="sub">Carregando seus certificados. Leva alguns segundos.</p>
+  <div class="barra"><div class="prog" id="prog"></div></div>
+  <div class="status" id="st">iniciando…</div>
+  <div id="falha" style="display:none"></div>
+</div>
+
+<script>
+/* Monta o sistema a partir das partes publicadas no repositório.
+   Usa o endereço bruto do GitHub, que serve com CORS liberado e
+   funciona mesmo quando o build do GitHub Pages está atrasado. */
+const BASE = 'https://raw.githubusercontent.com/hamiltonalves16-hub/hamiltonalves16-hub.github.io/main/sistema/';
+const PARTES = ['p1.txt', 'p2.txt', 'p3.txt'];
+
+const prog = document.getElementById('prog');
+const st = document.getElementById('st');
+
+async function carrega() {
+  let html = '';
+  for (let i = 0; i < PARTES.length; i++) {
+    st.textContent = 'carregando ' + (i + 1) + ' de ' + PARTES.length + '…';
+    const r = await fetch(BASE + PARTES[i], { cache: 'no-store' });
+    if (!r.ok) throw new Error('peça ' + (i + 1) + ': HTTP ' + r.status);
+    html += await r.text();
+    prog.style.width = Math.round(((i + 1) / PARTES.length) * 100) + '%';
+  }
+  if (html.indexOf('<') !== 0) throw new Error('conteúdo inválido');
+  st.textContent = 'abrindo o sistema…';
+  document.open();
+  document.write(html);
+  document.close();
+}
+
+carrega().catch(function (e) {
+  document.getElementById('tit').textContent = 'Não consegui abrir';
+  document.getElementById('sub').textContent = 'O sistema não carregou. Veja o detalhe abaixo.';
+  prog.style.background = '#E5484D';
+  st.textContent = '';
+  const f = document.getElementById('falha');
+  f.style.display = 'block';
+  f.innerHTML = '<div class="erro">' +
+    '<p style="color:#94949A;font-size:13px;margin-bottom:12px">Detalhe: ' + e.message + '</p>' +
+    'Se você salvou esta página no computador e abriu com duplo clique, ela precisa de internet para carregar.' +
+    '<br><br>Abra pelo endereço:<br>' +
+    '<code>https://hamiltonalves16-hub.github.io/sistema/</code>' +
+    '</div><button class="botao" onclick="location.reload()">Tentar de novo</button>';
+});
+</script>
+</body>
+</html>
