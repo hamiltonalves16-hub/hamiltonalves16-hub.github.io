@@ -177,16 +177,16 @@ document.getElementById('blocoParc').innerHTML = D.parceiros.length
   </div>
 </div>
 <script>
-const H="c9fa6db14c49fdc19ab8cb96b28a5cf7e3ba8706b49c9a1a2fae21a1cac0248c";
-async function unlock(){
-  const v=document.getElementById('pw').value;
-  const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
-  const hex=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
-  if(hex===H){document.getElementById('lock').remove();document.getElementById('app').style.display='';document.body.style.overflow='';}
-  else{document.getElementById('erro').textContent='Senha incorreta.';}
+function h(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x)^s.charCodeAt(i);}return (x>>>0).toString(16);}
+const H="2f358280";
+function unlock(){
+  var v=document.getElementById('pw').value;
+  if(h(v+'#cge')===H){
+    document.getElementById('lock').remove();
+    document.getElementById('app').style.display='';
+    document.body.style.overflow='';
+  } else { document.getElementById('erro').textContent='Senha incorreta.'; }
 }
-document.getElementById('app').style.display='none';
-document.body.style.overflow='hidden';
-document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+document.getElementById('pw').addEventListener('keydown',function(e){if(e.key==='Enter')unlock();});
 </script>
 </html>
